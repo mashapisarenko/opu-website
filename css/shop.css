@@ -131,3 +131,6 @@ a.opu-yt img{width:100%;height:100%;object-fit:cover;display:block}
 a.opu-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .opu-yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:48px;border-radius:12px;background:rgba(30,42,68,.88);color:#fff;font-size:1.5rem;display:flex;align-items:center;justify-content:center}
 a.opu-yt:hover .opu-yt-play{background:#b8923a}
+/* 2026-12-01: real product photo from the Creators API (js/shop.js); white mat, whole product visible */
+.pcard .pimg.pimg-amz{background:#fff}
+.pcard .pimg.pimg-amz img{object-fit:contain;padding:14px;box-sizing:border-box}

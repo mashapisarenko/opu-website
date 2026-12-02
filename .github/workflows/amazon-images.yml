@@ -1,0 +1,70 @@
+name: Amazon images
+
+# Real product photos for the shop, from Amazon's official Creators API.
+# scripts/fetch_amazon_images.py writes data/amazon_images.json; js/shop.js shows those
+# image URLs (hotlinked, never re-hosted) inside the existing affiliate links.
+# Associates IP License: an image link may be stored for at most 24 hours, so this runs
+# twice a day, and js/shop.js ignores any entry older than 24 hours.
+# If the API refuses (for example AssociateNotEligible), the previous file is kept, then
+# entries older than 24 hours are purged so nothing out of date is ever served.
+# Secrets (Settings > Secrets and variables > Actions): AMAZON_CREATORS_CLIENT_ID,
+# AMAZON_CREATORS_CLIENT_SECRET, AMAZON_CREATORS_CREDENTIAL_VERSION. See docs/AMAZON_IMAGES_README.md.
+
+on:
+  schedule:
+    - cron: '5 13 * * *'   # 13:05 UTC = 5:05 in Las Vegas
+    - cron: '5 1 * * *'    # 01:05 UTC = 17:05 in Las Vegas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: amazon-images
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch images from the Creators API
+        id: fetch
+        continue-on-error: true
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_VERSION }}
+          AMAZON_PARTNER_TAG: musicalgalaxi-20
+        run: python3 scripts/fetch_amazon_images.py
+
+      - name: On failure, drop image links older than 24 hours
+        if: steps.fetch.outcome == 'failure'
+        run: python3 scripts/fetch_amazon_images.py --purge-stale
+
+      - name: Commit and push if the file changed
+        run: |
+          git add -N data/amazon_images.json 2>/dev/null || true
+          if git diff --quiet -- data/amazon_images.json; then
+            echo "nothing changed — no commit"
+          else
+            git config user.name  "OPU shop images"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/amazon_images.json
+            git commit -m "Shop: Amazon product images refreshed (Creators API)"
+            git push || { git pull --rebase && git push; }
+          fi
+
+      - name: Report the API failure
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "The Creators API call failed — see the ERROR_CODE line in the 'Fetch images' step."
+          exit 1
