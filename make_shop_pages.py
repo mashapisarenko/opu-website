@@ -257,7 +257,7 @@ XMAS_SLUGS = {"index": "A keyboard, a piano, headphones or a microphone is a gif
               "pianos": "A piano is the gift that gets played every day, long after the wrapping is gone.",
               "digital-pianos": "A weighted-key digital piano is the gift I would give an adult who has always wanted to play.",
               "keyboards": "A keyboard is the easiest way to give someone a first year of music without a big space or a big spend.",
-              "headphones-for-piano": "Headphones let a new pianist practise at any hour, which is often what decides whether they keep playing.",
+              "headphones-for-piano": "Headphones let a new pianist practice at any hour, which is often what decides whether they keep playing.",
               "microphones-and-audio-interfaces": "A microphone or interface lets a player record their own playing and hear it back, the fastest way to improve.",
               "gifts-for-pianists": "Every pick on this page is something I would give a pianist, chosen for how it will actually be used."}
 XMAS_GUIDES = [("christmas-gifts-for-pianists", "Christmas gifts for pianists"), ("gifts-for-pianists", "Gifts for pianists"),
