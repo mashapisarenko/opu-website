@@ -232,11 +232,12 @@ PAGES = [
   related=["luxury-gifts-for-pianists", "music-and-wellbeing", "gifts-for-pianists"]),
 
  dict(slug="luxury-gifts-for-pianists", cats=["luxury-gifts"], icon="💎",
+  asins=['B00PXLX2TC', 'B0GXW9C8QC', 'B08J9MVB6W', 'B007GPJGNY', 'B0F2N1YCQ3', 'B08ZR34S9T', 'B0B33PXPJT', 'B0DGTHKCZ3', 'B0086WQNZ0', 'B000TJQ75E', 'B0D15QXV5B', 'B0CSMM5M1Z', 'B0BSKN3HNT', 'B01I4CK604', 'B08GRQ8SCB', 'B004FNQOVC', 'B00X7GCQEM', 'B00WUFYWW0', 'B004JIQV52', 'B078PW73KW'],
   label="Luxury Gifts", blurb="A few special-occasion splurges.",
   h1="Luxury Gifts for Pianists and Serious Music Lovers",
   title="Luxury Gifts for Pianists and Serious Music Lovers",
   desc="Luxury gifts for pianists and serious music lovers: audiophile reference headphones and noise-cancelling models, selected by a concert pianist.",
-  intro="For a special occasion, the best gift for a musician is something that improves how they hear. I keep this list short on purpose. It holds reference-grade headphones and one noise-cancelling pair, each described only by its own listing.",
+  intro="For a special occasion, the best gift for a musician is something that improves how they hear. I keep this list short on purpose. It holds reference-grade headphones, a fine pen and landmark recordings, and, for the biggest occasions, a digital grand and a concert digital piano. Each is described only by its own listing.",
   criteria=["<strong>Sound quality</strong> that a musician would notice.",
             "<strong>Comfort</strong> for long sessions.",
             "<strong>Open-back or noise-cancelling.</strong> Decide whether the recipient listens at home or travels.",
