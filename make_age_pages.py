@@ -19,7 +19,7 @@ SAMEAS = ["https://www.mariapisarenko.com", "https://www.linkedin.com/in/mariapi
 AGES = [
  dict(slug="piano-lessons-for-adults-in-their-20s", decade="20s", label="Your 20s",
   title="Learning Piano in Your 20s: Lessons for Young Adults",
-  desc="Learning piano in your 20s? Skip the bad habits apps and videos teach. Free, ordered lessons for young adults from concert pianist Dr. Maria Pisarenko, DMA.",
+  desc="Learning piano in your 20s? Skip the bad habits apps and videos teach. A free video course, in order, from concert pianist Dr. Maria Pisarenko, DMA.",
   payoff_title="Why learn piano in your 20s",
   h1="Learning Piano in Your 20s, Without Teaching Yourself Bad Habits",
   answer="Yes, you can learn piano properly in your twenties, and the fastest route is to be taught the sound, the hand and the page in the right order instead of copying falling colored bars from a video. I am a concert pianist and university professor, and this free course is built for exactly that.",
@@ -97,7 +97,7 @@ AGES = [
 
  dict(slug="piano-lessons-for-adults-in-their-50s", decade="50s", label="Your 50s",
   title="Can You Learn Piano at 50? Piano Lessons for Adults 50+",
-  desc="Can you learn piano at 50? Yes. Piano lessons for adults 50+: free step-by-step lessons and written feedback from concert pianist Dr. Maria Pisarenko, DMA.",
+  desc="Can you learn piano at 50? Yes. Piano lessons for adults 50+: a free video course and written feedback from concert pianist Dr. Maria Pisarenko, DMA.",
   payoff_title="Why learn piano in your 50s",
   h1="Can You Learn Piano at 50? Play the Music You Grew Up With",
   answer="Yes, you can learn piano at 50. Adults can learn to read, to play with both hands and to make a real sound at any age; the pace is different and the results are real. I am a concert pianist and teacher, and this is the course I built for adults like you.",
@@ -149,7 +149,7 @@ AGES = [
 
  dict(slug="piano-lessons-for-adults-in-their-70s", decade="70s", label="Your 70s and beyond",
   title="Piano Lessons for Seniors: Learning Piano at 70 and Beyond",
-  desc="Piano lessons for seniors: learning piano at 70 and beyond with free, unhurried lessons and personal feedback from concert pianist Dr. Maria Pisarenko, DMA.",
+  desc="Piano lessons for seniors: learning piano at 70 and beyond with a free, unhurried video course and feedback from concert pianist Dr. Maria Pisarenko, DMA.",
   payoff_title="Why learn piano at 70 and beyond",
   h1="Piano Lessons for Seniors: Learning Piano at 70 and Beyond, the Songs You Have Always Loved",
   answer="Yes, you can learn piano at 70 and beyond. You can start with a single lesson today, repeat it as many times as you like, and aim at one favorite song. I am a concert pianist and teacher, and I built this course to be unhurried.",
@@ -460,7 +460,7 @@ def build_hub(head_pre, hdr, foot):
     cards = "".join('<a class="card" href="%s.html"><h3>%s</h3><p class="muted">%s</p><span class="btn dark" style="margin-top:8px;display:inline-block">Read this page &rarr;</span></a>' % (
         a["slug"], esc(a["label"]), esc(a["sub"])) for a in AGES)
     faq = [("Is there a best age to start learning piano?","The best age is the one you are in. Children and adults learn differently, and adults bring focus, patience and a clear idea of the music they love."),
-           ("Can adults really learn piano from free online lessons?","Yes, if the lessons are in order and teach the sound and the hand, not only which key to press. The free course here has 41 lessons, and you can send a recording for feedback."),
+           ("Can adults really learn piano from free online video lessons?","Yes, if the lessons are in order and teach the sound and the hand, not only which key to press. The free course here has 41 lessons, and you can send a recording for feedback."),
            ("Will the website tell me which songs I can learn?","Each age page lists music from that decade. Tell me the one you want and I will point you to the lessons that lead to it.")]
     faq_html = "".join('<details class="faq-q"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(an)) for q, an in faq)
     faq_ld = ld({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":an}} for q, an in faq]})

@@ -23,8 +23,8 @@
       '<option value="blog">An article on this site</option><option value="friend">A friend or a recommendation</option>' +
       '<option value="concert">A concert, or mariapisarenko.com</option><option value="other">Somewhere else</option></select></div></div>' +
       '<div class="ofrow"><div><label for="' + p + 'need">What can I help with?</label><select id="' + p + 'need" name="need">' +
-      '<option value="feedback">Feedback on my playing</option><option value="lessons">Private 1-on-1 lessons on Zoom</option><option value="gift">Gift certificate</option>' +
-      '<option value="returning">I played as a child and want to come back</option><option value="course">A question about the free course</option>' +
+      '<option value="feedback">Free written feedback on my playing</option><option value="lessons">Private 1-on-1 lessons on Zoom (paid, from $60)</option><option value="gift">Gift certificate</option>' +
+      '<option value="returning">I played as a child and want to come back</option><option value="course">A question about the free video course</option>' +
       '<option value="book">A question about a book</option><option value="press">Press, concerts or collaboration</option><option value="other">Something else</option></select></div>' +
       '<div><label for="' + p + 'where">Where exactly? <span>(optional)</span></label><input id="' + p + 'where" name="found_other" placeholder="e.g. the video on middle C"></div></div>' +
       '<label for="' + p + 'msg">Your message</label><textarea id="' + p + 'msg" name="message" placeholder="What would you like to play, and what feels hard?"></textarea>' +
@@ -34,7 +34,7 @@
       '<label class="ofchk"><input type="checkbox" name="consent" value="on"> I am sending this recording so Dr. Pisarenko can give me written feedback by email.</label></div></div>' +
       '<div class="ofhp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>' +
       '<div class="ofact"><button class="btn" type="submit">Send</button><span class="ofalt">Or email <a href="mailto:' + MAIL + '">' + MAIL + '</a></span></div>' +
-      '<p class="ofmsg ok" style="display:none">Thank you. It is on its way to me, and I read and answer every one myself. Feedback on a recording arrives by email.</p>' +
+      '<p class="ofmsg ok" style="display:none">Thank you. It is on its way to me, and I read and answer every one myself. Feedback on a recording arrives by email. What is free: the 41-lesson video course and written feedback. Private Zoom lessons are paid, from $60.</p>' +
       '<p class="ofmsg err" style="display:none"></p></form>';
 
     var f = h.querySelector("form"), file = f.querySelector('input[type="file"]'), more = f.querySelector(".ofrecmore");
