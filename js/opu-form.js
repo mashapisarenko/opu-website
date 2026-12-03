@@ -92,3 +92,23 @@
     });
   });
 })();
+
+/* 2026-12-03: count every Amazon click on every page (blog, books, gift guides), not only shop buttons.
+   Shop buttons (a[data-asin]) are already counted by js/shop.js, so they are skipped here. */
+(function () {
+  "use strict";
+  document.addEventListener("click", function (e) {
+    try {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a || a.hasAttribute("data-asin") || typeof window.gtag !== "function") return;
+      var href = a.href || "";
+      if (!/(^|\.)amazon\.[a-z.]+\/|amzn\.to\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      window.gtag("event", "affiliate_click", {
+        category: "article",
+        asin: m ? m[1].toUpperCase() : (/amzn\.to/i.test(href) ? "short-link" : ""),
+        link_url: href.slice(0, 100)
+      });
+    } catch (err) { /* never break the link */ }
+  });
+})();
