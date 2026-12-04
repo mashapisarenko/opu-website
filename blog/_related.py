@@ -18,6 +18,15 @@ HERE = pathlib.Path(__file__).resolve().parent
 QUEUE = HERE / "_queue"
 
 RELATED = {
+ # --- added 2026-12-04: the Christmas book series, 5-17 Dec ---
+ "15-christmas-carols-adult-beginner-can-play": ["silent-night-true-story-and-how-to-play-it", "christmas-gift-for-an-adult-who-wants-to-play-piano", "how-to-count-music-out-loud"],
+ "silent-night-true-story-and-how-to-play-it": ["15-christmas-carols-adult-beginner-can-play", "how-to-make-the-melody-sing", "o-holy-night-story-and-how-to-play-it"],
+ "christmas-gift-for-an-adult-who-wants-to-play-piano": ["15-christmas-carols-adult-beginner-can-play", "gifts-for-adult-piano-beginners", "choosing-your-first-piano-piece"],
+ "o-holy-night-story-and-how-to-play-it": ["15-christmas-carols-adult-beginner-can-play", "how-to-count-music-out-loud", "silent-night-true-story-and-how-to-play-it"],
+ "jingle-bells-was-not-written-for-christmas": ["15-christmas-carols-adult-beginner-can-play", "easy-christmas-carols-for-adult-beginners", "how-to-count-music-out-loud"],
+ "joy-to-the-world-story-and-how-to-play-it": ["15-christmas-carols-adult-beginner-can-play", "how-to-make-the-melody-sing", "the-first-noel-and-hark-the-herald-angels-sing"],
+ "the-first-noel-and-hark-the-herald-angels-sing": ["15-christmas-carols-adult-beginner-can-play", "joy-to-the-world-story-and-how-to-play-it", "choosing-your-first-piano-piece"],
+ "coventry-carol-and-o-come-o-come-emmanuel": ["15-christmas-carols-adult-beginner-can-play", "how-to-make-the-melody-sing", "christmas-eve-at-the-piano"],
  # --- added 2026-10-15: The Pianist, 21 Nov - 28 Jan ---
  "chopin-sonata-no-2-what-to-listen-for": ["what-playing-musically-actually-means", "how-to-make-the-melody-sing", "what-happens-in-a-solo-recital"],
  "brahms-rhapsodies-op-79-for-the-listener": ["what-playing-musically-actually-means", "how-to-practice-slowly", "rachmaninoff-and-the-adult-hand"],
