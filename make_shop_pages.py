@@ -92,6 +92,7 @@ ST.apply(C.PAGES, GUIDES)
 import shop_2027 as Y27  # 2026-11-20 New Year 2027 landing page
 S.BLOG[Y27.SLUG] = list(Y27.LINKED_ARTICLES)
 import shop_complete_gift as CG  # 2026-12-01 instrument + lessons + method book page
+import shop_book as BOOK  # 2026-12-05 her own Christmas book card on the gift guides
 
 def url(p): return "https://www.amazon.com/dp/%s?tag=%s" % (p["asin"], TAG)
 
@@ -284,7 +285,7 @@ def xmas_pair(slug):
             '<p style="margin:0;font-size:.95rem">Lesson prices increase January 1, 2027; gift certificates bought by December 31 keep today&#39;s price.</p></section>')
 
 def head_block(slug, top):
-    return xmas_lead(slug) + top + xmas_pair(slug) + CG.strip(slug) + Y27.strip(slug) + guide_callout(slug) + pair_strip(slug) + cross_sell(slug)
+    return xmas_lead(slug) + BOOK.first(slug) + top + BOOK.strip(slug) + xmas_pair(slug) + CG.strip(slug) + Y27.strip(slug) + guide_callout(slug) + pair_strip(slug) + cross_sell(slug)
 
 OPU_PATH = """<section class="shop-cta"><h2>Would you rather learn than buy more gear?</h2>
 <p>The shop exists to support your learning. The learning itself can start free: all 41 lessons of my beginner course are published, and I give feedback on your playing at no charge. When you want a teacher, I take private students online. I am also preparing a method book series for adults who learn alone.</p>
@@ -460,7 +461,7 @@ def build_category(pg):
         ST.see_also(slug) + read_next(slug) +
         '<h2 style="margin-top:40px">What else might you need?</h2>' + related_html(pg["related"]) +
         OPU_PATH + AUTHOR)
-    lds = [item_list_ld(prods, pg["h1"]), faq_ld(pg["faqs"]), crumb_ld(pg["label"], slug)]
+    lds = [item_list_ld(prods, pg["h1"]), faq_ld(pg["faqs"]), crumb_ld(pg["label"], slug)] + ([BOOK.ld()] if slug in BOOK.FIRST_SLUGS else [])
     html_ = page(slug, pg["title"], pg["desc"], pg["h1"], "Chosen by a concert pianist", esc(pg["answer"]), body, lds,
                  '<a href="index.html">Shop</a> / %s' % esc(pg["label"]))
     (OUT / (slug + ".html")).write_text(html_, encoding="utf-8")
@@ -611,7 +612,7 @@ def build_hub():
     hol += '<a href="../gift-certificate.html"><span aria-hidden="true">🎁</span>Gift online lessons</a>'
     tops = pick(h["top"])
     top_html = '<div class="pgrid">' + "".join(card(p, i, "top-picks") for i, p in enumerate(tops)) + "</div>"
-    body = (section(xmas_lead("index") + '<div class="shop-prose"><p class="lead">%s</p></div>' % esc(h["intro"]) + P.START_HERE +
+    body = (section(xmas_lead("index") + '<div class="shop-prose"><p class="lead">%s</p></div>' % esc(h["intro"]) + P.START_HERE + BOOK.card("index", BOOK.HER_OWN) +
                     '<h2 style="margin-top:30px">What do you need today?</h2><p class="muted">Shop by need: start with the problem you want to solve.</p>' +
                     '<div class="needgrid">%s</div>' % needs +
                     GIFT_CARD + xmas_pair("index") + Y27.strip("index") +

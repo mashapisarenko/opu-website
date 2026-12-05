@@ -257,3 +257,32 @@ footer p{margin:.35rem 0}
 /* 2026-11-14: shop pointer near the top of buyer articles (blog/_shop_links.py, markers <!--opu-shoptop-->) */
 .opu-shoptop{background:var(--paper,#fffdf8);border:1px solid var(--line,#e6dfcf);border-left:4px solid var(--gold,#c19a4b);border-radius:12px;padding:12px 18px;margin:18px 0}
 .opu-shoptop p{margin:0}
+
+/* 2026-12-05: her own Christmas book (books.html feature, home-page launch strip, gift-page book card) */
+.bookfeature{background:linear-gradient(160deg,#fffdf8,#f6efdf);border-bottom:1px solid var(--line)}
+.bookfeature .bf-grid{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:34px;align-items:center}
+.bookfeature .bf-cover{display:block;border-radius:6px;box-shadow:0 18px 40px rgba(30,42,68,.28),0 3px 8px rgba(30,42,68,.18);line-height:0;max-width:300px}
+.bookfeature .bf-cover img{width:100%;height:auto;border-radius:6px;display:block}
+.bookfeature h2{margin:4px 0 4px}
+.bookfeature .bf-sub{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--navy-2);font-size:1.12rem;margin:0 0 14px}
+.bookfeature ul{margin:0 0 18px;padding-left:20px}
+.bookfeature li{margin:6px 0}
+.bookfeature .bf-buy{display:inline-block;font-size:1.15rem;padding:15px 30px}
+.bookfeature .bf-links{display:flex;gap:14px 22px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}
+.bookfeature .bf-disc{font-size:.86rem;color:var(--muted);margin:6px 0 0}
+@media(max-width:700px){.bookfeature .bf-grid{grid-template-columns:1fr;justify-items:center;text-align:left}.bookfeature .bf-cover{max-width:240px}}
+.launchstrip{background:var(--navy);color:#fff}
+.launchstrip .wrap{display:flex;gap:14px 18px;align-items:center;justify-content:center;flex-wrap:wrap;padding:11px 22px}
+.launchstrip img{width:34px;height:auto;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.launchstrip p{margin:0;color:#fff;font-size:.98rem;line-height:1.4}
+.launchstrip p b{color:var(--gold)}
+.launchstrip a.ls-go{color:var(--gold);font-weight:600;white-space:nowrap}
+.launchstrip a.ls-go:hover{text-decoration:underline}
+.bookpick{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 22px;margin:24px 0}
+.bookpick .bp-cover{display:block;line-height:0;box-shadow:0 10px 24px rgba(30,42,68,.25);border-radius:4px}
+.bookpick .bp-cover img{width:100%;height:auto;border-radius:4px;display:block}
+.bookpick .bp-eyebrow{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold-d);margin:0 0 4px}
+.bookpick h3{margin:0 0 6px;font-size:1.2rem}
+.bookpick p{margin:0 0 10px;font-size:.95rem;color:#3d4050}
+.bookpick .bp-disc{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+@media(max-width:560px){.bookpick{grid-template-columns:1fr;justify-items:start}.bookpick .bp-cover{width:130px}}

@@ -6,6 +6,7 @@ Rules: no Amazon prices, no ratings, no sale or discount words, no Amazon images
 lessons.html; adults learning alone, worldwide; no Las Vegas; no children or parents.
 The price line carries the same TODO 2027-01-01 marker as shop_2027.py, so the January 1 task removes it here too."""
 import html
+import shop_book as BOOK
 
 SLUG = "complete-piano-gift"
 TITLE = "The Complete Piano Gift: Piano, Lessons and Method Book"
@@ -125,7 +126,8 @@ def build(g):
         '<div class="shop-prose"><p class="lead">A piano without a plan becomes furniture. It happens all the time: a beautiful instrument bought with real hope, '
         'played for two weeks, then left closed. The instrument was never the problem. What was missing was someone to say where the hands go, '
         'what to practice tomorrow and what comes next. This gift gives all three from the start: an instrument, a teacher and the book, '
-        'chosen by a concert pianist who teaches adults online, wherever they live.</p></div>'
+        'chosen by a concert pianist who teaches adults online, wherever they live.</p></div>' +
+        BOOK.card(SLUG) +
         '<p class="shop-links" style="margin:6px 0 0">%s</p>' % jump +
         '<h2 style="margin-top:40px" id="sets">Which complete piano gift should you give?</h2>'
         '<p class="muted">Three sets, from the most generous to the gentlest start. Each one pairs the instrument with lessons and the book. '

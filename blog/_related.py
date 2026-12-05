@@ -18,6 +18,14 @@ HERE = pathlib.Path(__file__).resolve().parent
 QUEUE = HERE / "_queue"
 
 RELATED = {
+ # --- added 2026-12-05: batch 17, the seven remaining carols, two a day with the seasonal articles, 8-20 Dec ---
+ "away-in-a-manger-was-not-written-by-luther": ["15-christmas-carols-adult-beginner-can-play", "o-come-little-children-was-a-spring-song-first", "why-your-hands-get-tense-at-the-piano"],
+ "o-come-little-children-was-a-spring-song-first": ["15-christmas-carols-adult-beginner-can-play", "longfellow-civil-war-i-heard-the-bells-on-christmas-day", "how-to-count-music-out-loud"],
+ "longfellow-civil-war-i-heard-the-bells-on-christmas-day": ["15-christmas-carols-adult-beginner-can-play", "once-in-royal-davids-city-one-boy-sings-first", "the-left-hand-is-not-the-weak-hand"],
+ "once-in-royal-davids-city-one-boy-sings-first": ["15-christmas-carols-adult-beginner-can-play", "deck-the-halls-is-a-welsh-new-years-eve-tune", "how-to-make-the-melody-sing"],
+ "deck-the-halls-is-a-welsh-new-years-eve-tune": ["15-christmas-carols-adult-beginner-can-play", "nobody-knows-who-wrote-we-wish-you-a-merry-christmas", "how-to-practice-slowly"],
+ "nobody-knows-who-wrote-we-wish-you-a-merry-christmas": ["15-christmas-carols-adult-beginner-can-play", "o-come-all-ye-faithful-began-in-a-copyists-manuscripts", "why-you-stop-every-time-you-make-a-mistake"],
+ "o-come-all-ye-faithful-began-in-a-copyists-manuscripts": ["15-christmas-carols-adult-beginner-can-play", "away-in-a-manger-was-not-written-by-luther", "how-to-count-music-out-loud"],
  # --- added 2026-12-04: the Christmas book series, 5-17 Dec ---
  "15-christmas-carols-adult-beginner-can-play": ["silent-night-true-story-and-how-to-play-it", "christmas-gift-for-an-adult-who-wants-to-play-piano", "how-to-count-music-out-loud"],
  "silent-night-true-story-and-how-to-play-it": ["15-christmas-carols-adult-beginner-can-play", "how-to-make-the-melody-sing", "o-holy-night-story-and-how-to-play-it"],
