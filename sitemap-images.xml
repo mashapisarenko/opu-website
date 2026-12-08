@@ -18,6 +18,9 @@
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-cashapp.png</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-zelle.png</image:loc></image:image>
   </url>
+  <url><loc>https://onlinepianouniversity.com/giveaway.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://onlinepianouniversity.com/</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/dr-maria-pisarenko-concert-pianist-at-piano.jpg</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.webp</image:loc></image:image>
@@ -221,6 +224,10 @@
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/chopin-sonata-no-2-what-to-listen-for.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://onlinepianouniversity.com/blog/christmas-gift-for-an-adult-who-wants-to-play-piano.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-pink-floor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/christmas-gifts-for-musicians.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-piano-strings.jpg</image:loc></image:image>
