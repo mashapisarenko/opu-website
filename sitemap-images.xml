@@ -18,6 +18,9 @@
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-cashapp.png</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-zelle.png</image:loc></image:image>
   </url>
+  <url><loc>https://onlinepianouniversity.com/giveaway.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://onlinepianouniversity.com/</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/dr-maria-pisarenko-concert-pianist-at-piano.jpg</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.webp</image:loc></image:image>
@@ -85,6 +88,10 @@
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/are-digital-grand-pianos-worth-it.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-at-the-piano.jpg</image:loc></image:image>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://onlinepianouniversity.com/blog/away-in-a-manger-was-not-written-by-luther.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-burgundy-sofa.jpg</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/bach-toccata-in-e-minor-listening-guide.html</loc>
@@ -221,6 +228,10 @@
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/chopin-sonata-no-2-what-to-listen-for.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://onlinepianouniversity.com/blog/christmas-gift-for-an-adult-who-wants-to-play-piano.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-pink-floor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/christmas-gifts-for-musicians.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-piano-strings.jpg</image:loc></image:image>
@@ -385,6 +396,10 @@
   <url><loc>https://onlinepianouniversity.com/blog/mozart-concerto-no-21-andante.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://onlinepianouniversity.com/blog/o-holy-night-story-and-how-to-play-it.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-concert-gown.jpg</image:loc></image:image>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://onlinepianouniversity.com/blog/online-piano-lessons-vs-in-person.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/lead-seated-black.jpg</image:loc></image:image>
   </url>
@@ -501,6 +516,9 @@
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-teacher-author.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/tatiana-nikolayeva-the-teacher-who-heard-me-play.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://onlinepianouniversity.com/blog/tchaikovsky-the-seasons-december.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/the-gnessin-academy-and-the-teachers-who-shaped-me.html</loc>
