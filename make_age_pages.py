@@ -22,11 +22,11 @@ AGES = [
   desc="Learning piano in your 20s? Skip the bad habits apps and videos teach. A free video course, in order, from concert pianist Dr. Maria Pisarenko, DMA.",
   payoff_title="Why learn piano in your 20s",
   h1="Learning Piano in Your 20s, Without Teaching Yourself Bad Habits",
-  answer="Yes, you can learn piano properly in your twenties, and the fastest route is to be taught the sound, the hand and the page in the right order instead of copying falling colored bars from a video. I am a concert pianist and university professor, and this free course is built for exactly that.",
+  answer="Yes, you can learn piano properly in your twenties, and the fastest route is to be taught the sound, the hand and the page in the right order instead of copying falling colored bars from a video. I am a concert pianist who has taught at universities in the USA, and this free course is built for exactly that.",
   related="If you have already tried an app, read <a href=\"blog/piano-apps-vs-a-real-teacher.html\">piano apps versus a real teacher</a>. You can <a href=\"free-course.html\">start the free online piano course</a>, or work with me live in <a href=\"lessons.html\">private online piano lessons for adults on Zoom</a>.",
   sub="You can learn almost anything from a screen. Piano is the one skill where the screen quietly teaches your hands to do the wrong thing. Here is how to avoid that, for free.",
   intro=["You are probably learning from videos, an app, or both. That works for the first month. Then the same thing happens to almost everyone: you can follow the colored bars, you cannot read a page of music, and the pieces you actually want stay out of reach.",
-         "I am Dr. Maria Pisarenko, a concert pianist and university professor, and Online Piano University is the free course I built for adults who teach themselves. It starts with the sound and the hand, so your first year is not something you have to undo later."],
+         "I am Dr. Maria Pisarenko, a concert pianist who has taught at universities in the USA, and Online Piano University is the free course I built for adults who teach themselves. It starts with the sound and the hand, so your first year is not something you have to undo later."],
   songs_title="Songs adults in their 20s want to play",
   songs_sub="The music of your teens and early twenties, the pieces people in your decade most often hum at a keyboard.",
   songs=["Perfect (Ed Sheeran)","drivers license (Olivia Rodrigo)","when the party's over (Billie Eilish)","Ocean Eyes (Billie Eilish)","Love Story (Taylor Swift)","Someone You Loved (Lewis Capaldi)","Let Her Go (Passenger)","River Flows in You (Yiruma)","Cornfield Chase (Hans Zimmer, Interstellar)","One Summer's Day (Joe Hisaishi, Spirited Away)","Comptine d'un autre été (Yann Tiersen)","Hedwig's Theme (John Williams)","Merry-Go-Round of Life (Joe Hisaishi, Howl's Moving Castle)","Always With Me (Youmi Kimura, Spirited Away)","Zelda's Lullaby (Koji Kondo)","Megalovania (Toby Fox, Undertale)","Clair de Lune (Debussy)","Experience (Ludovico Einaudi)"],
@@ -425,7 +425,7 @@ def build_age(a, head_pre, hdr, foot):
   <span class="eyebrow">Your teacher</span>
   <h2>Who is teaching you: Dr. Maria Pisarenko, concert pianist</h2>
   <img src="images/dr-maria-pisarenko-concert-pianist-at-piano.jpg" alt="Dr. Maria Pisarenko, DMA, concert pianist and piano teacher for adults in their {esc(a["decade"])}, at the piano" width="1200" height="1648" loading="lazy" style="float:right;width:min(220px,38%);height:auto;margin:0 0 12px 20px;border-radius:10px">
-  <p>I am <a href="about.html">Dr. Maria Pisarenko, DMA</a>, a concert pianist and university professor. I trained in the Russian school at the Central Music School of the Moscow Conservatory and the Gnessin Academy, and I teach at the college level. My work with adult beginners is the reason this course exists. You can read what the press and students say on the <a href="press.html">press</a> and <a href="reviews.html">reviews</a> pages.</p>
+  <p>I am <a href="about.html">Dr. Maria Pisarenko, DMA</a>, a concert pianist who has taught at universities in the USA. I trained in the Russian school at the Central Music School of the Moscow Conservatory and the Gnessin Academy, and I teach at the college level. My work with adult beginners is the reason this course exists. You can read what the press and students say on the <a href="press.html">press</a> and <a href="reviews.html">reviews</a> pages.</p>
 </div></section>
 
 {BOOK_BLOCK}

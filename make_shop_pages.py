@@ -67,7 +67,7 @@ FOOTER = re.sub(r'<p class="disclaimer"[^>]*>As an Amazon Associate I earn from 
                 '<p class="shop-disc-foot">As an Amazon Associate I earn from qualifying purchases.</p>', FOOTER)
 AUTHOR = ('<aside class="card" style="display:flex;gap:16px;align-items:center;margin:34px 0 0;padding:18px 20px">'
           '<img src="../images/blog/dr-maria-pisarenko-piano-concert-gown.jpg" alt="Dr. Maria Pisarenko, concert pianist" width="96" height="96" style="width:96px;height:96px;border-radius:50%;object-fit:cover" loading="lazy">'
-          '<p style="margin:0"><strong>Dr. Maria Pisarenko, D.M.A.</strong> is a concert pianist and university piano professor. She teaches adults online at Online Piano University and chooses everything in this shop herself.</p></aside>')
+          '<p style="margin:0"><strong>Dr. Maria Pisarenko, D.M.A.</strong> is a concert pianist who has taught piano at universities in the USA. She teaches adults online at Online Piano University and chooses everything in this shop herself.</p></aside>')
 CAPTURE = re.search(r'<section class="section" style="padding-top:0">\s*<div class="wrap">\s*<div class="capture">.*?</section>', TPL, re.S).group(0)
 SCRIPTS = '<script src="../js/config.js" defer></script>\n<script src="../js/site.js" defer></script>\n<script src="../js/shop.js" defer></script>'
 
@@ -293,7 +293,7 @@ OPU_PATH = """<section class="shop-cta"><h2>Would you rather learn than buy more
 
 GIFT_CARD = ('<a class="giftcard" href="../gift-certificate.html"><div class="gc-art" aria-hidden="true">🎁</div><div>'
              '<span class="gc-eyebrow">Featured gift</span><h3>Gift online piano lessons</h3>'
-             '<p>Private online lessons with me, Dr. Maria Pisarenko, D.M.A., concert pianist and professor. A gift certificate suits an adult beginner, '
+             '<p>Private online lessons with me, Dr. Maria Pisarenko, D.M.A., concert pianist and piano teacher. A gift certificate suits an adult beginner, '
              'a returning player, or a parent who always wanted to learn, wherever they live.</p>'
              '<span class="btn">Give online lessons &rarr;</span></div></a>')
 

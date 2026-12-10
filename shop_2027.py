@@ -92,7 +92,7 @@ def build(g):
     plan = "".join("<li><strong>%s</strong> %s</li>" % (_e(a), b) for a, b in PLAN)
     lessons = ('<section class="shop-cta y27-lessons" id="lessons"><h2>Start with a concert pianist</h2>'
                '<p>A keyboard gets you to the first note. A teacher gets you to the tenth, the hundredth and the first piece you are proud of. '
-               'I am Dr. Maria Pisarenko, D.M.A., a concert pianist and university piano professor, and I teach adults online, wherever they live. '
+               'I am Dr. Maria Pisarenko, D.M.A., a concert pianist who has taught piano at universities in the USA, and I teach adults online, wherever they live. '
                'You can begin three ways, and none of them requires the others.</p>'
                '<ul class="shop-list"><li><strong>Free:</strong> my <a href="../free-course.html">41-lesson beginner course</a>, published in full, in order.</li>'
                '<li><strong>Private:</strong> <a href="../lessons.html">online piano lessons with me</a>, built around your hands, your piano and your goals.</li>'

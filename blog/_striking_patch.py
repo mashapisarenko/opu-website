@@ -27,7 +27,7 @@ ART = {
         ("Why does my sustain pedal work backwards?", "The polarity usually does not match. Switch the keyboard off, plug the pedal in with your foot off it, then switch the keyboard on again, or use the pedal's polarity switch if it has one.")]),
  "gifts-for-piano-teachers": dict(
   title="Gifts for Piano Teachers They Will Actually Use (2026)",
-  desc="Gifts for piano teachers from a piano professor: music lights, metronomes, scores and thank-you notes teachers use, plus lessons as a gift.",
+  desc="Gifts for piano teachers from a concert pianist and piano teacher: music lights, metronomes, scores and thank-you notes teachers use, plus lessons as a gift.",
   quick="The best gifts for piano teachers are small, useful and personal: a music stand light, a good metronome, a score or book, or a music-themed accessory, with a handwritten note about what you have learned. A recording of your own playing is the gift almost every teacher keeps. For more ideas, see my <a href=\"../shop/gifts-for-piano-teachers.html\">piano teacher gifts shop page</a>.",
   faqs=[("What do piano teachers really want as a gift?", "Something that makes teaching easier, or something that shows you practiced: a stand light, a metronome, a book, or a note and a recording of your progress."),
         ("What should an adult student give their piano teacher?", "A thoughtful book or a small music accessory, and a note naming one piece you can now play. Adults are often surprised how much that note means."),

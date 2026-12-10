@@ -72,7 +72,7 @@ OVR = {
   see=[("piano-bench-height-posture", "how to set your bench height")]),
  "gifts-for-piano-teachers": dict(
   title="Piano Teacher Gifts 2026: Music Teacher Gift Ideas",
-  desc="Piano teacher gifts and music teacher gift ideas from a piano professor: books, jewelry, headphones and thank-you presents a teacher will use.",
+  desc="Piano teacher gifts and music teacher gift ideas from a concert pianist and piano teacher: books, jewelry, headphones and thank-you presents a teacher will use.",
   h1="Piano Teacher Gifts: Music Teacher Gift Ideas for 2026",
   answer="A piano teacher rarely wants something expensive. A good book, a piece of music jewelry, a music-themed mug or a good pair of headphones says you noticed, and a recording of your own playing says the most.",
   quick=("The best piano teacher gifts are small, useful and personal: a music book, a stand light, a music-themed mug or piece of jewelry, a good pair of headphones, plus a note about what you have learned. "

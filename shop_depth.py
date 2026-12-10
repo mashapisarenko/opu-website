@@ -18,7 +18,7 @@ LEARN = {
  "luxury-gifts-for-pianists": "How this helps you learn: great listening equipment trains the ear, and a trained ear is half of playing well.",
 }
 
-WHY = "I recommend this gear because it is what my adult students need to work through my free 41-lesson course and, later, to use with my upcoming method books. I am a concert pianist and a university piano professor, and these are the kinds of tools I look at first when a student asks what to buy."
+WHY = "I recommend this gear because it is what my adult students need to work through my free 41-lesson course and, later, to use with my upcoming method books. I am a concert pianist who has taught piano at universities in the USA, and these are the kinds of tools I look at first when a student asks what to buy."
 
 DEPTH = {
 "digital-pianos": """

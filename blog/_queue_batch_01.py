@@ -9,7 +9,7 @@ SPECS = [
  "description": "Adults almost never stop learning piano because they lack talent. They stop for four ordinary, predictable reasons — and a concert pianist explains how to design every one of them out before it happens.",
  "sub": "Almost nobody stops because they lack talent. They stop for four ordinary reasons, and every one of them can be designed out in advance.",
  "image": "lead-burgundy-sofa.jpg",
- "image_alt": "Dr. Maria Pisarenko, concert pianist and university professor",
+ "image_alt": "Dr. Maria Pisarenko, concert pianist who has taught at universities in the USA",
  "cta_text": "The free course this is built on &mdash; forty-one lessons, from your first note:",
  "cta_href": "https://youtu.be/AzU01rYWHK8",
  "cta_link": "Start at Lesson 1 &rarr;",

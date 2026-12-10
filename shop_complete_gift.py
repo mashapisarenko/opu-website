@@ -87,7 +87,7 @@ def _cert_card(cid, cert):
             '<img src="../images/shop/types/gift-box.svg" width="600" height="450" loading="lazy" decoding="async" alt="Illustration of a gift box: a lesson gift certificate"></a>'
             '<p class="pbadge">The teacher</p><div class="pmeta"><span class="pbrand">Online Piano University</span><span class="ptype">Gift certificate</span></div>'
             '<h3>%s</h3><p><strong>%s.</strong> %s</p>'
-            '<p class="pfor"><strong>Taught by</strong> Dr. Maria Pisarenko, DMA, concert pianist and university piano professor, online, worldwide.</p>'
+            '<p class="pfor"><strong>Taught by</strong> Dr. Maria Pisarenko, DMA, concert pianist and piano teacher, online, worldwide.</p>'
             '<a class="btn shop-btn" href="../gift-certificate.html#pricing">Choose this certificate</a></article>' % (_e(head), line, note))
 
 

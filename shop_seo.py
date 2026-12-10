@@ -86,7 +86,7 @@ META = {
  "index": dict(title="Online Piano Store: Pianos, Accessories & Music Gifts",
    desc="An online piano store curated by concert pianist Dr. Maria Pisarenko: digital pianos, keyboards, piano accessories, books and music gifts for adults.",
    h1="Online Piano Store: Pianos, Accessories and Music Gifts",
-   intro="I am Dr. Maria Pisarenko, D.M.A., a concert pianist and university piano professor, and every item here is something I would be glad to see in a student's home: a keyboard with a real touch, headphones for daily practice, a bench at the right height, a light to read by, a simple way to record yourself and send me your playing for free feedback, and gifts for the musicians in your life. Amazon sells and ships everything; I choose it.",
+   intro="I am Dr. Maria Pisarenko, D.M.A., a concert pianist who has taught piano at universities in the USA, and every item here is something I would be glad to see in a student's home: a keyboard with a real touch, headphones for daily practice, a bench at the right height, a light to read by, a simple way to record yourself and send me your playing for free feedback, and gifts for the musicians in your life. Amazon sells and ships everything; I choose it.",
    answer="This online piano store is my own list of recommendations: digital pianos, keyboards, piano accessories, sheet music books and music gifts, each chosen by a concert pianist who teaches adults. Browse by need, budget or holiday, then buy on Amazon."),
  "digital-pianos": dict(title="Digital Piano Store: Best Digital Pianos for Adults",
    desc="Shop digital pianos for adult beginners, picked by a concert pianist: 88 weighted keys, a real piano sound and a sustain pedal, from budget to premium.",
@@ -134,7 +134,7 @@ META = {
  "gifts-for-piano-teachers": dict(title="Gifts for Music Teachers and Piano Teachers",
    h1="Gifts for Music Teachers and Piano Teachers", label="Gifts for Music Teachers",
    blurb="Thank-you gifts for a music or piano teacher.",
-   desc="Gifts for music teachers and piano teachers, chosen by a piano professor: books, jewelry, music-themed gifts, listening gear and thank-you presents.",
+   desc="Gifts for music teachers and piano teachers, chosen by a concert pianist and piano teacher: books, jewelry, music-themed gifts, listening gear and thank-you presents.",
    answer="A music teacher rarely wants something expensive. A good book, a piece of music jewelry, a music-themed mug or a good pair of headphones says you noticed, and a recording of your own playing says the most."),
 }
 
@@ -314,7 +314,7 @@ EXTRA_GUIDE_FAQ = {
 GUIDE_Q = {
  "gifts-for-pianists": ("Why trust a concert pianist's gift list?", "Which gift should I give a pianist?", "What do gift buyers ask?"),
  "gifts-for-adult-beginners": ("Why trust a teacher of adults?", "What should I give an adult who is learning piano?", "What do gift buyers ask about adult beginners?"),
- "gifts-for-piano-teachers": ("Why trust a piano professor's list?", "What can I give my music teacher?", "What do students ask about teacher gifts?"),
+ "gifts-for-piano-teachers": ("Why trust a concert pianist's list?", "What can I give my music teacher?", "What do students ask about teacher gifts?"),
 }
 
 def _teacher_sections(orig):

@@ -274,7 +274,7 @@ def pianos_body(ctx):
             ("Should I buy a digital piano or a keyboard?", "A digital piano if you can: weighted keys are what teach touch. A keyboard if space or budget is tight, chosen with touch-sensitive keys and planned as a stepping stone."),
             ("What else do I need with a digital piano?", "A sustain pedal, an adjustable bench, headphones and a stand if the piano has no legs. I list each in its own shop page.")]
     html = (section(
-        '<div class="shop-prose"><p class="lead">%s</p></div>' % esc("I am a concert pianist and a university piano professor, and when an adult asks me which piano to buy, the honest answer starts with the keys, not the brand. This department puts every kind of piano I can recommend in one place, from a careful first budget to the most expensive instruments Amazon sells, and each page says what the listing states and nothing more.") +
+        '<div class="shop-prose"><p class="lead">%s</p></div>' % esc("I am a concert pianist who has taught piano at universities in the USA, and when an adult asks me which piano to buy, the honest answer starts with the keys, not the brand. This department puts every kind of piano I can recommend in one place, from a careful first budget to the most expensive instruments Amazon sells, and each page says what the listing states and nothing more.") +
         START_HERE +
         '<h2 style="margin-top:34px">Which kind of piano are you shopping for?</h2>' + catgrid +
         '<h2 style="margin-top:40px">Which piano fits my budget, from a first piano to a luxury one?</h2><p class="muted">Piano picks from every department, in order of ladder: budget, mid-range, premium, luxury. Open any listing on Amazon to check today&#39;s price.</p>' +
