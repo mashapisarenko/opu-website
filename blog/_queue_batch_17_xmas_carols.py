@@ -73,7 +73,7 @@ article("bells", "I Heard the Bells on Christmas Day", 6, "2026-12-12", "longfel
  "This one does exactly that, and the man who wrote its words was writing out of loss.",
  "A poem written in wartime",
  ["Henry Wadsworth Longfellow wrote this poem on Christmas Day, 1863, during the American Civil War.",
-  "In the poem, peace seems far away — and then the bells ring out that wrong will fail and right prevail. In 1872 the organist John Baptiste Calkin joined the words to this melody."],
+  "In the poem, peace seems far away — and then the bells ring out that wrong will fail and right will prevail. In 1872 the organist John Baptiste Calkin joined the words to this melody."],
  "The painting in my book for this carol is John Constable&rsquo;s <em>Salisbury Cathedral from the Bishop&rsquo;s Grounds</em>, c. 1825, in the Metropolitan Museum of Art.",
  [("Keep the bells in the bass steady.", "A steady pulse in the left hand is the sound of the bells. Practice it alone first, slowly, until it is even without effort."),
   ("Let the sound be calm.", "Play it softly and evenly, and let the bells’ answer at the end of the story come through the sound, not through force."),
