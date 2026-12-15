@@ -59,7 +59,7 @@ carols = [
  ("children", "O Come, Little Children", "Schulz wrote it in 1794 as a spring song; around 1830 it found its Christmas words.", None),
  ("noel", "The First Noel", "Most likely from Cornwall; the words were printed in 1823 and the tune ten years later.", "the-first-noel-and-hark-the-herald-angels-sing"),
  ("david", "Once in Royal David's City", "Since 1919 it has opened Christmas Eve at King's College, Cambridge, with one boy singing alone.", None),
- ("bells", "I Heard the Bells on Christmas Day", "Longfellow wrote it during the Civil War, after years of grief; the bells answer that right will prevail.", None),
+ ("bells", "I Heard the Bells on Christmas Day", "Longfellow wrote it on Christmas Day, 1863, during the Civil War; the bells ring out that right will prevail.", None),
  ("holy", "O Holy Night", "Written for Midnight Mass in Roquemaure, France, in 1847; Adolphe Adam set it within days.", "o-holy-night-story-and-how-to-play-it"),
  ("jingle", "Jingle Bells", "Published in 1857 without a word about Christmas, and played in orbit by the Gemini 6 crew in 1965.", "jingle-bells-was-not-written-for-christmas"),
  ("joy", "Joy to the World", "Watts's 1719 psalm paraphrase, with a tune Lowell Mason published in 1836.", "joy-to-the-world-story-and-how-to-play-it"),
@@ -317,7 +317,7 @@ F_BODY = """
 
 <p>In my book it is paired with Sandro Botticelli's <em>Madonna and Child with Angels</em>, 1465/1470, in the National Gallery of Art, Washington.</p>
 
-<p><strong>How to play it.</strong> Keep the sound hushed and steady; the minor key holds grief and love in the same breath. Practice one phrase at a time at the same low, even level, and resist the urge to swell: a lullaby is not a performance.</p>
+<p><strong>How to play it.</strong> Keep the sound hushed and steady, like a lullaby sung close to a sleeping child. Practice one phrase at a time at the same low, even level, and resist the urge to swell: a lullaby is not a performance.</p>
 
 <h2>O Come, O Come, Emmanuel</h2>
 
@@ -327,7 +327,7 @@ F_BODY = """
 
 <p>The painting in my book is Jan van Eyck's <em>The Annunciation</em>, c. 1434/1436, in the National Gallery of Art, Washington.</p>
 
-<p><strong>How to play it.</strong> This hymn does not hurry the waiting. Take the minor melody slowly; when &ldquo;Rejoice&rdquo; comes, it is a lifting of the shoulders, not a shout. Count it out loud at first, as slow music is easy to rush: <a href="how-to-count-music-out-loud.html">here is how</a>.</p>
+<p><strong>How to play it.</strong> This hymn does not hurry the waiting. Take the minor melody slowly. When &ldquo;Rejoice&rdquo; comes, let the sound lift and brighten — joy, not volume. Count it out loud at first, as slow music is easy to rush: <a href="how-to-count-music-out-loud.html">here is how</a>.</p>
 
 <h2>A tip for both</h2>
 
