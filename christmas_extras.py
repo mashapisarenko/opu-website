@@ -36,6 +36,14 @@ else:
             t = t.replace('<h2>Keep going</h2>\n<ul>\n', '<h2>Keep going</h2>\n<ul>\n<li><a href="%s">%s lesson: %s</a></li>\n' % (d["page"], lab, html.escape(d["short"])), 1)
     fn.write_text(t, encoding="utf-8")
 
+t = fn.read_text(encoding="utf-8")
+if "Free sheet music on screen" not in t:
+    t = t.replace('<h2>The story of The First Noel</h2>', M.FREE_LINE + '<h2>The story of The First Noel</h2>', 1)
+    q = '<h3>Where do I get the sheet music for The First Noel?</h3>'
+    t = t.replace(q, '<h3>Do I need to buy sheet music?</h3>\n<p>%s</p>\n' % html.escape(M.FREE_A).replace("&#x27;", "&#x27;") + q, 1)
+    t = t.replace('   "name": "Where do I get the sheet music for The First Noel?"', '   "name": "Do I need to buy sheet music?",\n   "acceptedAnswer": {"@type": "Answer", "text": %s}\n  },\n  {\n   "@type": "Question",\n   "name": "Where do I get the sheet music for The First Noel?"' % json.dumps(M.FREE_A), 1)
+    fn.write_text(t, encoding="utf-8")
+
 # 2. sitemap-video
 sv = HERE/"sitemap-video.xml"
 s = sv.read_text(encoding="utf-8")

@@ -116,6 +116,10 @@ def clips(d):
         out.append((t, st, e, n))
     return out
 
+FREE_LINE = '<p><strong>Free sheet music on screen</strong> &mdash; read the notes as you play along. The notes are shown on screen in the lesson (on-screen notes, not a download); the book has them on paper if you prefer.</p>\n'
+FREE_A = ("No. The notes are shown on screen in every lesson, so you can read them as you play along (they are on screen, not a download). "
+          "The book Easy Christmas Piano for Adults has the score on paper if you want it, in paperback and Kindle.")
+
 def faq(d):
     nm = d["short"]
     ki = key_info(d)
@@ -130,6 +134,7 @@ def faq(d):
         qs.append(("What key is %s in?" % nm,
           "In this lesson %s is in %s, with %s beats in a bar. The score is in the book Easy Christmas Piano for Adults." % (nm, ki[0], ki[1])))
     qs.append(("What is the story of %s?" % nm, story))
+    qs.append(("Do I need to buy sheet music?", FREE_A))
     qs.append(("Where do I get the sheet music for %s?" % nm,
       "The score is in Dr. Maria Pisarenko's book Easy Christmas Piano for Adults, available on Amazon in paperback and Kindle. The page for this carol has a QR code that opens the play-along video."))
     qs.append(("Can I slow the lesson down?",
@@ -224,6 +229,7 @@ def page(d, all_d):
     <article class="post">
 <p>I am Dr. Maria Pisarenko, a concert pianist with a Doctor of Musical Arts degree. This lesson is for adults who are teaching themselves: no teacher beside you, no rush. By the end you will be ready to play %(nm)s, and the video lets you play along with me.</p>
 
+%(free)s
 <h2>The story of %(nm)s</h2>
 %(story)s
 <h2>How to start</h2>
@@ -257,7 +263,7 @@ def page(d, all_d):
     </article>
   </div>
 </section>
-''' % dict(h1=esc(d["title_page"]), nm=esc(nm), vid=vid, date=fmt_date(), story=story_html, li=li,
+''' % dict(h1=esc(d["title_page"]), nm=esc(nm), vid=vid, date=fmt_date(), story=story_html, free=FREE_LINE, li=li,
            tempo=esc(tempo), pa=PLAYALONG[d["code"]], chap=chap, book=BOOK, kindle=KINDLE, ec=ec,
            faq=faqh, trans=trans, nxt=nxt,
            keyline=(" in %s and %s beats in a bar" % (ki[0], ki[1])) if ki else "")
@@ -295,7 +301,8 @@ def hub(all_d):
     <p class="sub" style="color:#5b6478;margin-top:0">%(n)d carol tutorials for adults who are teaching themselves, with Dr. Maria Pisarenko, DMA.</p>
     <article class="post">
 <p>I am Dr. Maria Pisarenko, a concert pianist with a Doctor of Musical Arts degree. Each lesson below is calm and short: the story of the carol, how to start, and then a play-along. No teacher beside you is needed, and you can slow any video with YouTube&#x27;s playback speed.</p>
-<p>The scores are in my book <a href="%(book)s" target="_blank" rel="noopener sponsored">Easy Christmas Piano for Adults</a> (paperback; also on <a href="%(kindle)s" target="_blank" rel="noopener sponsored">Kindle</a>). <em>As an Amazon Associate I earn from qualifying purchases.</em></p>
+<p><strong>Free sheet music on screen:</strong> in every lesson the notes are shown on screen, so you can read them as you play along (on-screen notes, not a download).</p>
+<p>The scores on paper are in my book <a href="%(book)s" target="_blank" rel="noopener sponsored">Easy Christmas Piano for Adults</a> (paperback; also on <a href="%(kindle)s" target="_blank" rel="noopener sponsored">Kindle</a>). <em>As an Amazon Associate I earn from qualifying purchases.</em></p>
 <ul style="list-style:none;padding:0;margin:24px 0">
 %(cards)s</ul>
 <h2>More to explore</h2>
