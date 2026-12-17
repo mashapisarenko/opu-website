@@ -40,7 +40,7 @@ SPECS = [
 
 <p>So errors set. Not big dramatic errors: a collapsing third finger, a wrist that rises at the end of every phrase, a habit of rushing whenever the notes get easier. Small things that take a minute to correct in week six and a season to correct in year two.</p>
 
-<p><strong>What to do instead:</strong> film yourself. Once a week, one minute, phone on the music stand. You will see in ten seconds what you could not feel in a month. And if you want another musician's ears on it, send it to me &mdash; <a href="../submit.html">I read and answer recordings, and it costs nothing</a>.</p>
+<p><strong>What to do instead:</strong> film yourself. Once a week, one minute, phone on the music stand. You will see in ten seconds what you could not feel in a month. And if you want another musician's ears on it, send it to me &mdash; <a href="../submit.html">I read and answer recordings</a>.</p>
 
 <h2>Week ten: life happens, and there was no plan for it</h2>
 

@@ -24,7 +24,7 @@ AGES = [
   h1="Learning Piano in Your 20s, Without Teaching Yourself Bad Habits",
   answer="Yes, you can learn piano properly in your twenties, and the fastest route is to be taught the sound, the hand and the page in the right order instead of copying falling colored bars from a video. I am a concert pianist who has taught at universities in the USA, and this free course is built for exactly that.",
   related="If you have already tried an app, read <a href=\"blog/piano-apps-vs-a-real-teacher.html\">piano apps versus a real teacher</a>. You can <a href=\"free-course.html\">start the free online piano course</a>, or work with me live in <a href=\"lessons.html\">private online piano lessons for adults on Zoom</a>.",
-  sub="You can learn almost anything from a screen. Piano is the one skill where the screen quietly teaches your hands to do the wrong thing. Here is how to avoid that, for free.",
+  sub="You can learn almost anything from a screen. Piano is the one skill where the screen quietly teaches your hands to do the wrong thing. Here is how to avoid that, with a free video course.",
   intro=["You are probably learning from videos, an app, or both. That works for the first month. Then the same thing happens to almost everyone: you can follow the colored bars, you cannot read a page of music, and the pieces you actually want stay out of reach.",
          "I am Dr. Maria Pisarenko, a concert pianist who has taught at universities in the USA, and Online Piano University is the free course I built for adults who teach themselves. It starts with the sound and the hand, so your first year is not something you have to undo later."],
   songs_title="Songs adults in their 20s want to play",
@@ -236,7 +236,7 @@ PAYOFF_TITLE = "What this gives you"
 BOOK_BLOCK = """<section style="background:var(--paper);padding:36px 0"><div class="wrap" style="max-width:820px">
 <span class="eyebrow">Coming soon</span>
 <h2>My method book and a practice app are on the way</h2>
-<p>I am writing a piano method book for adults who teach themselves, built on the same order as these lessons: sound first, then the hand, then the page. A free note-reading practice app is also in development. Both are works in progress, and anyone on my email list hears first. <a href="#guide">Join the list</a> or <a href="books.html">see the books and gear I recommend now</a>.</p>
+<p>I am writing a piano method book for adults who teach themselves, built on the same order as these lessons: sound first, then the hand, then the page. A note-reading practice app is also in development. Both are works in progress, and anyone on my email list hears first. <a href="#guide">Join the list</a> or <a href="books.html">see the books and gear I recommend now</a>.</p>
 </div></section>"""
 
 CONTACT_CSS = """
@@ -460,7 +460,7 @@ def build_hub(head_pre, hdr, foot):
     cards = "".join('<a class="card" href="%s.html"><h3>%s</h3><p class="muted">%s</p><span class="btn dark" style="margin-top:8px;display:inline-block">Read this page &rarr;</span></a>' % (
         a["slug"], esc(a["label"]), esc(a["sub"])) for a in AGES)
     faq = [("Is there a best age to start learning piano?","The best age is the one you are in. Children and adults learn differently, and adults bring focus, patience and a clear idea of the music they love."),
-           ("Can adults really learn piano from free online video lessons?","Yes, if the lessons are in order and teach the sound and the hand, not only which key to press. The free course here has 41 lessons, and you can send a recording for feedback."),
+           ("Can adults really learn piano from online video lessons?","Yes, if the lessons are in order and teach the sound and the hand, not only which key to press. The free course here has 41 lessons, and you can send a recording for feedback."),
            ("Will the website tell me which songs I can learn?","Each age page lists music from that decade. Tell me the one you want and I will point you to the lessons that lead to it.")]
     faq_html = "".join('<details class="faq-q"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(an)) for q, an in faq)
     faq_ld = ld({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":an}} for q, an in faq]})

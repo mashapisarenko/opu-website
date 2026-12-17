@@ -7,7 +7,7 @@ LEARN = {
  "piano-benches-and-stands": "How this helps you learn: correct sitting height. Get the bench right and the forearm, wrist and sound improve at once, and every lesson of the free course becomes easier on the body.",
  "piano-pedals": "How this helps you learn: a pedal that behaves like a piano pedal teaches your foot the right movement from the start, so you will not have to relearn it when you play pieces from my upcoming method books.",
  "headphones-for-piano": "How this helps you learn: daily practice. Short sessions every day beat long sessions once a week, and good headphones remove the excuses of late hours, thin walls and sleeping households.",
- "record-yourself-playing": "How this helps you learn: recording yourself and sending it for feedback. A clear clip is all I need to hear your playing, and my feedback is free at the feedback page.",
+ "record-yourself-playing": "How this helps you learn: recording yourself and sending it for feedback. A clear clip is all I need to hear your playing, and I give feedback on the feedback page.",
  "speakers-for-keyboards": "How this helps you learn: listening to your own tone. Good speakers let you hear touch and evenness, which is what I ask you to listen for in every lesson.",
  "piano-books-and-sheet-music": "How this helps you learn: it keeps your study in order. These are books I would choose beside the free course while my upcoming method books are being prepared.",
  "practice-tools": "How this helps you learn: a steady rhythm. A steady pulse, a stable stand and an evenly lit page let your eyes and ears do their work, and a practice record shows you progress over weeks.",
@@ -53,7 +53,7 @@ DEPTH = {
 """,
 "record-yourself-playing": """
 <h2>A teacher's guide to recording yourself</h2>
-<p>Recording yourself is the quickest way to hear what a listener hears. It is also how you can send your playing to me for feedback: I read every message and listen to every recording myself, and the feedback is free.</p>
+<p>Recording yourself is the quickest way to hear what a listener hears. It is also how you can send your playing to me for feedback: I read every message and listen to every recording myself, and I write every response myself.</p>
 <h3>Start with sound</h3>
 <p>A handheld recorder or a USB microphone is enough. Place it a little above and in front of the instrument, record one short passage, and listen back. If you can hear the notes clearly, your setup is good enough to send.</p>
 <h3>Then the picture</h3>

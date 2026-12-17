@@ -52,7 +52,7 @@ SPECS = [
 
 <p>The thing twenty minutes cannot give you is another pair of ears. You can build a perfectly good practice at home; you cannot easily tell whether your own third finger is collapsing, because you hear what you meant to play. Once a week, put your phone on the music stand and film one minute of it. Watch it that evening. It is the cheapest teacher in the world.</p>
 
-<p>And if you would like a musician to watch it with you, <a href="../submit.html">send it to me &mdash; I answer recordings myself and it costs nothing</a>. Twenty honest minutes a day and one set of outside ears a week will take an adult beginner further in a year than most people manage in three.</p>
+<p>And if you would like a musician to watch it with you, <a href="../submit.html">send it to me &mdash; I answer recordings myself</a>. Twenty honest minutes a day and one set of outside ears a week will take an adult beginner further in a year than most people manage in three.</p>
 """
 },
 {

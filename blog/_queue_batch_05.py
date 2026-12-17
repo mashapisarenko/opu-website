@@ -69,7 +69,7 @@ SPECS = [
 
 <p>Look for one line: does the forearm run level into the hand, or dip at the wrist? And watch what happens at the difficult bar. In almost every recording I am sent, the setup is fine until the music gets hard, and then the wrist sinks and the shoulders rise. That is tension arriving on schedule, and once you have seen it on video you can catch it in the room.</p>
 
-<p>If you would like me to look at those thirty seconds, <a href="../submit.html">send them &mdash; I answer recordings myself and it costs nothing</a>. It is the fastest thirty seconds of teaching available to an adult learning alone.</p>
+<p>If you would like me to look at those thirty seconds, <a href="../submit.html">send them &mdash; I answer recordings myself</a>. It is the fastest thirty seconds of teaching available to an adult learning alone.</p>
 """
 },
 {

@@ -12,7 +12,7 @@ HUB = dict(
  desc="Digital pianos, keyboards, headphones, benches and recording gear chosen by concert pianist Dr. Maria Pisarenko, D.M.A., for adult piano students.",
  h1="The Online Piano University Shop",
  sub="Gear for adult piano students, chosen by a working concert pianist and piano teacher. Every category tells you what to look for and how it helps you learn.",
- intro="This is not a general store. It is a short, curated list from Dr. Maria Pisarenko, D.M.A., concert pianist who has taught piano at universities in the USA, of the instruments and tools my adult students actually need: a keyboard with a real touch, headphones for daily practice, a bench at the right height, a light to read by and a simple way to record yourself and send me your playing for free feedback.",
+ intro="This is not a general store. It is a short, curated list from Dr. Maria Pisarenko, D.M.A., concert pianist who has taught piano at universities in the USA, of the instruments and tools my adult students actually need: a keyboard with a real touch, headphones for daily practice, a bench at the right height, a light to read by and a simple way to record yourself and send me your playing for feedback.",
  faqs=[("What should an adult beginner buy first?", "An 88-key digital piano with weighted keys, a sustain pedal, an adjustable bench and a pair of closed-back headphones. Nothing else is needed to start."),
        ("Do I need to buy anything to use the free course?", "No. The 41-lesson course is free and so is feedback on your playing. The shop is for when you are ready for your own instrument."),
        ("Why is this shop different from a general store?", "Every category is chosen by a concert pianist who teaches adults and says why it helps you learn: touch, daily practice, correct height, reading music, and recording yourself."),
@@ -22,7 +22,7 @@ HUB = dict(
 
 def _gift_faq(who):
     return [("Where do the gift certificates fit in?", "If the person you are buying for would rather learn than own more things, give online piano lessons with me. Gift certificates bought by December 31 keep today's lesson price; prices increase January 1, 2027."),
-            ("Do I need to buy anything before starting lessons?", "No. My 41-lesson beginner course is free, and so is feedback on your playing. Gear only helps once the habit is there."),
+            ("Do I need to buy anything before starting lessons?", "No. My 41-lesson beginner course is free, and I write back on your playing. Gear only helps once the habit is there."),
             ("Are these affiliate links?", "Yes. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. I list only items I would be glad to see in a student's home."),
             ("How do I check the price?", "Open the listing on Amazon. Prices change often, so I do not print them here.")]
 

@@ -18,7 +18,7 @@ BODY = """
 
 <p><strong>Headphones and a sustain pedal.</strong> Headphones let you practice at any hour, which is what protects a new habit, and a piano-style pedal teaches your foot the right movement from the start. Both are small purchases next to the piano.</p>
 
-<p><strong>Someone to hear you.</strong> This is the one thing gear cannot give you. My <a href="../free-course.html">free 41-lesson course</a> is published in full, and when you have a recording, <a href="../submit.html">send it to me</a> and I will tell you what I hear, at no charge.</p>
+<p><strong>Someone to hear you.</strong> This is the one thing gear cannot give you. My <a href="../free-course.html">free 41-lesson course</a> is published in full, and when you have a recording, <a href="../submit.html">send it to me</a> and I will tell you what I hear.</p>
 
 <h2>What do you not need?</h2>
 

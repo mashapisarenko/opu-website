@@ -224,7 +224,7 @@ def cross_sell(slug):
     """On piano and keyboard pages: the free course, the gift certificate and the upcoming method book series."""
     if slug not in PIANO_SLUGS: return ""
     return ('<section class="shop-cta cross"><h2>Got the piano? Start with the free course</h2>'
-            '<p>An instrument is only the beginning. My 41-lesson beginner course is free and I read the playing you send me at no charge. '
+            '<p>An instrument is only the beginning. My 41-lesson beginner course is free and I read the playing you send me. '
             'I am also preparing a method book series for adults who learn alone; the email list on this page hears first.</p>'
             '<p class="shop-links"><a class="btn" href="../free-course.html">&#9654; Start the free course</a> '
             '<a class="btn ghost" href="../gift-certificate.html">Give online piano lessons as a gift</a></p></section>')
@@ -288,7 +288,7 @@ def head_block(slug, top):
     return xmas_lead(slug) + BOOK.first(slug) + top + BOOK.strip(slug) + xmas_pair(slug) + CG.strip(slug) + Y27.strip(slug) + guide_callout(slug) + pair_strip(slug) + cross_sell(slug)
 
 OPU_PATH = """<section class="shop-cta"><h2>Would you rather learn than buy more gear?</h2>
-<p>The shop exists to support your learning. The learning itself can start free: all 41 lessons of my beginner course are published, and I give feedback on your playing at no charge. When you want a teacher, I take private students online. I am also preparing a method book series for adults who learn alone.</p>
+<p>The shop exists to support your learning. The learning itself can start free: all 41 lessons of my beginner course are published, and I give feedback on your playing. When you want a teacher, I take private students online. I am also preparing a method book series for adults who learn alone.</p>
 <p class="shop-links"><a class="btn" href="../free-course.html">&#9654; Start the free 41-lesson course</a> <a class="btn ghost" href="../lessons.html">Private online lessons</a> <a class="btn ghost" href="../submit.html">Send me your playing for feedback &rarr;</a> <a class="btn ghost" href="../gift-certificate.html">Give online piano lessons</a></p></section>"""
 
 GIFT_CARD = ('<a class="giftcard" href="../gift-certificate.html"><div class="gc-art" aria-hidden="true">🎁</div><div>'
@@ -621,7 +621,7 @@ def build_hub():
             section('<h2>Which department are you shopping for?</h2><p class="muted">Each page starts with the question a buyer asks and ends with a way into the lessons.</p>'
                     '<div class="catgrid">%s</div>' % cats +
                     '<div class="howbox"><h2>Why trust a concert pianist&#39;s store?</h2><p style="margin:0">%s</p></div>' % esc(D.WHY)) +
-            section('<h2 id="music-tech">Which music tech and home studio gear do you need?</h2><p class="muted">For adults who want to record themselves, read music from a tablet or connect a keyboard to a computer. The gear is optional; the course and my feedback are free.</p>'
+            section('<h2 id="music-tech">Which music tech and home studio gear do you need?</h2><p class="muted">For adults who want to record themselves, read music from a tablet or connect a keyboard to a computer. The gear is optional; the course is free.</p>'
                     '<div class="catgrid">%s</div>' % "".join(catcard(pg["slug"], pg["icon"], pg["label"], pg["blurb"]) for pg in tech_pages)) +
             section("<h2>Where should a new pianist start?</h2><p class=\"muted\">My top picks: eight places to start, each described only by its own listing.</p>" + top_html) +
             section('<h2>How much do you want to spend?</h2><p class="muted">Shop by budget, described in words. Open any listing on Amazon to see today&#39;s price.</p>'
@@ -630,8 +630,8 @@ def build_hub():
                     '<div class="teaser" style="margin-top:20px"><div style="font-size:2.2rem" aria-hidden="true">🎼</div><h3>Online Piano University Collection &mdash; coming soon</h3>'
                     '<p style="margin:0">Things made for my own students, to go with the free course and the upcoming method books. Join the email list below to hear first.</p></div>') +
             section('<h2>What do buyers ask about this online piano store?</h2><div class="shop-faq">%s</div>' % faq_html(HUB_FAQS)) +
-            section('<h2>Do you need to buy anything to begin?</h2><p>No. The course is free, and so is feedback on your playing.</p>'
-                    '<p class="shop-links"><a class="btn" href="../free-course.html">&#9654; Free 41-lesson course</a> <a class="btn dark" href="../lessons.html">Private online lessons</a> <a class="btn dark" href="../submit.html">Free feedback on your playing</a> <a class="btn dark" href="../books.html">Books &amp; Gear</a></p>' +
+            section('<h2>Do you need to buy anything to begin?</h2><p>No. The course is free, and I write back on your playing.</p>'
+                    '<p class="shop-links"><a class="btn" href="../free-course.html">&#9654; Free 41-lesson course</a> <a class="btn dark" href="../lessons.html">Private online lessons</a> <a class="btn dark" href="../submit.html">Feedback on your playing</a> <a class="btn dark" href="../books.html">Books &amp; Gear</a></p>' +
                     read_next("index") + OPU_PATH + AUTHOR))
     coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Online Piano Store", "alternateName": h["h1"],
             "url": SITE + "/shop/", "description": h["desc"],

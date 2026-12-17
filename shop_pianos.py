@@ -132,7 +132,7 @@ PAGES = [
   faqs=[("What do I need to record piano at home?", "A recorder or microphones for sound, and a phone or a camera for video. Begin with a handheld recorder or a USB microphone, then add an interface and a pair of condensers when you are recording every week."),
         ("What is an audio interface?", "A box that turns the signal of a microphone or instrument into digital audio for your computer, and sends the sound back to your headphones. It lets you use professional XLR microphones."),
         ("Do I need two microphones for piano?", "Two, as a matched pair, give a stereo image, which is how most pianists want a piano recorded. One microphone works for a simple clip."),
-        ("Can I send a recording to my teacher?", "Yes. A clear clip is all I need for feedback, and my feedback is free: send me a video of your playing.")],
+        ("Can I send a recording to my teacher?", "Yes. A clear clip is all I need for feedback, and I write the feedback myself: send me a video of your playing.")],
   related=["record-yourself-playing", "headphones-for-piano", "speakers-for-keyboards"]),
 
  dict(slug="keyboard-cases-and-covers", icon="🧳", label="Keyboard Cases and Covers",

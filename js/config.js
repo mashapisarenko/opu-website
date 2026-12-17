@@ -32,7 +32,7 @@ window.OPU = {
   PAY_MONTH_30:   "",   // <- 4 x 30-minute lessons, $200
   PAY_PKG_60:     "",   // <- 10 x 60-minute lessons, $850
   PAY_PKG_30:     "",   // <- 10 x 30-minute lessons, $450
-  /* Feedback is FREE during the pilot - no checkout needed yet.
+  /* Feedback is offered during the pilot - no checkout needed yet.
      When it is time to charge, add PAY_REVIEW / PAY_REVIEW_SUB here
      and put the tier cards back on submit.html. */
 

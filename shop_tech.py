@@ -67,7 +67,7 @@ PAGES = [
   title="Best Audio Interfaces for Recording Piano at Home",
   desc="USB audio interfaces for recording a digital or acoustic piano at home, from a first interface to a studio-grade one, chosen by a concert pianist.",
   answer="For most adults a two-input USB audio interface is enough: it takes a pair of microphones or the stereo outputs of a digital piano and sends clean sound to your computer. Start with two inputs and a headphone output, and add more only when you know why.",
-  intro="An audio interface is the small box between your piano or microphones and your computer. It turns the sound into digital audio, powers condenser microphones, and gives you a headphone output with no delay. You do not need one to begin: a phone is enough for a first recording, and my feedback on your playing is free either way. Buy an interface when you want a recording that sounds like the piano in the room. I describe each interface by what its listing states, and I choose by how simple it is to set up and live with.",
+  intro="An audio interface is the small box between your piano or microphones and your computer. It turns the sound into digital audio, powers condenser microphones, and gives you a headphone output with no delay. You do not need one to begin: a phone is enough for a first recording, and my feedback on your playing is the same either way. Buy an interface when you want a recording that sounds like the piano in the room. I describe each interface by what its listing states, and I choose by how simple it is to set up and live with.",
   criteria=["<strong>Inputs.</strong> Two inputs cover a stereo pair of microphones or both outputs of a digital piano; one input is enough for a single microphone.",
             "<strong>Microphone preamps and phantom power.</strong> Condenser microphones need 48-volt phantom power, which the interface supplies.",
             "<strong>The connection.</strong> Check whether the interface uses USB-C or USB-A, and whether the cable you own fits your computer.",
@@ -190,7 +190,7 @@ PAGES = [
   faqs=[("What do I need to start a home recording studio?", "A computer or a recorder, a way to capture sound (an interface and microphone, or a USB microphone), headphones, and some recording software. A bundle packs most of these into one purchase."),
         ("Is a bundle better than buying pieces?", "A bundle is simpler and often cheaper than buying each piece. Buying pieces gives you more choice of microphone and headphones."),
         ("Can I record a digital piano without a microphone?", "Yes. A digital piano can connect straight to an interface or a computer by cable or USB, with no microphone."),
-        ("Do I need a studio to send you a recording?", "No. A phone is enough for my free feedback. A kit is for when you want to hear your playing as a listener does.")],
+        ("Do I need a studio to send you a recording?", "No. A phone is enough for my feedback. A kit is for when you want to hear your playing as a listener does.")],
   related=["audio-interfaces-for-home-recording", "microphones-and-audio-interfaces", "studio-monitors-for-home-recording", "mic-stands-and-studio-accessories"]),
 
  dict(slug="mic-stands-and-studio-accessories", icon="🎚️", label="Mic Stands and Studio Accessories",

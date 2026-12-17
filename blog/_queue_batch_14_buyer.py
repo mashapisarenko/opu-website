@@ -117,7 +117,7 @@ S.append(spec("how-to-record-a-digital-piano-without-a-microphone", "2027-02-01"
 <h2>Way 2: a cable to an audio interface</h2>
 <p>If your piano has a line output or a headphone output, you can run a cable from it to an interface and plug the interface into the computer. Use the line output if there is one, because the headphone output is shaped for headphones and can sound a little harsh when recorded. Focusrite lists one instrument input and one line input on the Scarlett Solo, which is why I suggest it here, and the interface's headphone output lets you listen without a delay. If you have never connected a piano to a computer, read """ + lk("how-to-connect-a-digital-piano-to-a-computer", "how to connect a digital piano to a computer") + """ first.</p>
 <h2>Way 3: a phone for a quick take</h2>
-<p>For a practice take that only you will hear, a phone's voice recorder held near the piano's speakers will do. It will not sound like a recording, but it will tell you whether your left hand came in on time. If you want to send me a recording for feedback, the free route on my site is the <a href="../submit.html">submit page</a>.</p>
+<p>For a practice take that only you will hear, a phone's voice recorder held near the piano's speakers will do. It will not sound like a recording, but it will tell you whether your left hand came in on time. If you want to send me a recording for feedback, the route on my site is the <a href="../submit.html">submit page</a>.</p>
 <h2>What to listen for in your recording</h2>
 <ul><li><strong>Evenness.</strong> Are the notes of a scale the same volume? Uneven notes mean uneven fingers.</li>
 <li><strong>Rhythm.</strong> Are the long notes held to their full length? Count aloud as you listen.</li>

@@ -82,7 +82,7 @@ def closing(shop_links, extra=""):
     s = ", ".join('<a href="../shop/%s.html">%s</a>' % x for x in shop_links)
     return ('<h2>Where to go next</h2><p>The full lists are in my shop: %s. %s</p>'
             '<p>The piano is only half the plan. My <a href="../free-course.html">free 41-lesson course</a> is published in full, and when you have a recording, '
-            '<a href="../submit.html">send it to me</a> and I will tell you what I hear, at no charge. If you are buying for someone else, '
+            '<a href="../submit.html">send it to me</a> and I will tell you what I hear. If you are buying for someone else, '
             'a <a href="../gift-certificate.html">gift certificate for online piano lessons</a> is a gift that needs no assembly.</p>' % (s, extra))
 
 

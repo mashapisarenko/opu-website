@@ -41,7 +41,7 @@ BLURB = ("Every carol is complete and in a comfortable key, arranged so that an 
 
 LEARN_ALONE = ('<p>If you are learning alone, the free <a href="../free-course.html">41-lesson course</a> is the place '
                'to begin, and when you have a recording of a carol, <a href="../submit.html">send it to me</a> and '
-               'I will tell you what I hear, at no charge.</p>')
+               'I will tell you what I hear.</p>')
 
 
 def video_p(k, name, extra=""):

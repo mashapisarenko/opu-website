@@ -23,7 +23,7 @@ def spec(slug, date, title, desc, sub, body, faq, seo_title=None):
     return d
 
 OUT = ('<p>The piano is only half the plan. The other half is a teacher who hears you. My <a href="../free-course.html">free 41-lesson course</a> is published in full, '
-       'and when you have a recording, <a href="../submit.html">send it to me</a> and I will tell you what I hear, at no charge.</p>')
+       'and when you have a recording, <a href="../submit.html">send it to me</a> and I will tell you what I hear.</p>')
 
 SPECS = []
 

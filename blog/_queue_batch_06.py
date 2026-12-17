@@ -62,7 +62,7 @@ SPECS = [{
 
 <p>Whichever way you lean, count out loud. Rhythm does not belong to reading or to the ear &mdash; it belongs to both, and it is the first thing a listener notices and the hardest thing to repair after a year of approximation. I have written separately about <a href="how-to-count-music-out-loud.html">the right way to count out loud</a>.</p>
 
-<p>The free course teaches reading from the first lesson, because that is the part that is hardest to add later &mdash; and it asks you to count out loud, and to listen, from the beginning. And if you want to know which of the two is currently carrying you, <a href="../submit.html">record a few minutes of your playing and send it</a>. The written feedback is free, and it will tell you what your ear is doing as well as what your hands are.</p>
+<p>The free course teaches reading from the first lesson, because that is the part that is hardest to add later &mdash; and it asks you to count out loud, and to listen, from the beginning. And if you want to know which of the two is currently carrying you, <a href="../submit.html">record a few minutes of your playing and send it</a>. I write the feedback myself, and it will tell you what your ear is doing as well as what your hands are.</p>
 """
 }]
 pathlib.Path("_specs_batch_06.json").write_text(json.dumps(SPECS, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -48,8 +48,8 @@ WHY = [
   "In my experience, adults who give up on the piano give up early, and not for lack of talent. They sit down, play what they remember, and do not know what to practice tomorrow. A lesson gives every week a next step, and that is what keeps the piano open."),
  ("Posture and hand set-up from day one.",
   "Bench height, a level forearm, a rounded hand and a free wrist. Habits formed alone in the first weeks are the hardest to undo later; I set them right in the first lesson."),
- ("Feedback on recordings is free.",
-  "Between lessons, and long after the certificate is used, they can record themselves on a phone and <a href=\"../submit.html\">send me the recording</a>. I listen and write back, at no charge."),
+ ("Written feedback on recordings.",
+  "Between lessons, and long after the certificate is used, they can record themselves on a phone and <a href=\"../submit.html\">send me the recording</a>. I listen and write back."),
 ]
 
 FAQS = [

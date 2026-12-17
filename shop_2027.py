@@ -46,7 +46,7 @@ PLAN = [
  ("Week 1: Set up and sit down.", "Place the keyboard where you will see it every day and set your bench so your forearms are level with the keys. Watch Lesson 1 of my free course, then play for ten minutes. The only goal is to do it again tomorrow."),
  ("Week 2: Find your hands.", "Learn where middle C is and place both hands around it. Fifteen minutes a day, slowly, with the lessons in order. Skip nothing; the order is what makes it easy."),
  ("Week 3: Play a real tune.", "Choose the first short piece from the course and count it out loud. Practice it in small pieces, hands separately first, and stop each session while it still feels good."),
- ("Week 4: Record and send.", "Record yourself on your phone and <a href=\"../submit.html\">send me the recording</a>; I read it and tell you what I hear, at no charge. Then decide what comes next: the free course alone, or private lessons with me."),
+ ("Week 4: Record and send.", "Record yourself on your phone and <a href=\"../submit.html\">send me the recording</a>; I read it and tell you what I hear. Then decide what comes next: the free course alone, or private lessons with me."),
 ]
 
 FAQS = [
@@ -107,7 +107,7 @@ def build(g):
                   ("weighted-vs-semi-weighted-keys", "Weighted or semi-weighted keys?"),
                   ("digital-piano-vs-acoustic-beginner", "Digital piano or acoustic piano for a beginner?")]
     reads = "".join(blog_item(b) for b in LINKED_ARTICLES) + "".join('<li><a href="../blog/%s.html">%s</a></li>' % (s, _e(t)) for s, t in live_reads)
-    reads += '<li><a href="../shop/which-digital-piano-to-buy.html">Which digital piano to buy: my long guide</a></li><li><a href="../submit.html">Send me your playing for free feedback</a></li>'
+    reads += '<li><a href="../shop/which-digital-piano-to-buy.html">Which digital piano to buy: my long guide</a></li><li><a href="../submit.html">Send me your playing for feedback</a></li>'
     related = related_html(["digital-pianos", "headphones-for-piano", "piano-benches-and-stands", "piano-pedals", "keyboards", "gifts-for-adult-beginners"])
     body = section(
         '<div class="howbox quick-answer"><h2>Quick answer</h2><p style="margin:0">To start piano in 2027 you need a keyboard with weighted keys if you can have them (61 touch-sensitive keys will carry a first year), '

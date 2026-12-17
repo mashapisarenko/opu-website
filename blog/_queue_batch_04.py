@@ -131,7 +131,7 @@ SPECS = [
 
 <p>This is also where a returner has an advantage a child never has: you can be told something once and act on it. Most of what a weekly lesson gave you at nine was noticing, not explaining, and noticing can be replaced by a phone on the music stand and a pair of outside ears now and then.</p>
 
-<p>If you would like those outside ears, <a href="../submit.html">send me the minute &mdash; I answer recordings myself and it is free</a>. Tell me what you played as a child and where you stopped; it changes what I look for.</p>
+<p>If you would like those outside ears, <a href="../submit.html">send me the minute &mdash; I answer recordings myself</a>. Tell me what you played as a child and where you stopped; it changes what I look for.</p>
 
 <p>You are not starting again. You are restarting with an adult's understanding, an adult's ear and thirty years of listening behind you &mdash; and, this time, the chance to be taught the half nobody taught you the first time.</p>
 """
@@ -184,7 +184,7 @@ SPECS = [
 
 <p><strong>Use a real course, in order, rather than a playlist.</strong> The ordering is most of what a curriculum is. Jumping between videos by topic gives you gaps you will not know you have &mdash; and gaps in the first year are exactly what produces a plateau in the second.</p>
 
-<p><strong>Get outside ears occasionally.</strong> Not weekly. A handful of times a year is enough to catch a fault before it sets. That is why I read and answer recordings people send me, and why it is free: the point is that a small physical fault caught in month two takes a minute to correct, and the same fault caught in year two takes a season.</p>
+<p><strong>Get outside ears occasionally.</strong> Not weekly. A handful of times a year is enough to catch a fault before it sets. That is why I read and answer recordings people send me, and why I do it: the point is that a small physical fault caught in month two takes a minute to correct, and the same fault caught in year two takes a season.</p>
 
 <h2>What I would say if you asked me straight</h2>
 

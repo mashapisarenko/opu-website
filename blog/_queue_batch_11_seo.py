@@ -25,7 +25,7 @@ spec("easy-piano-songs-for-adult-beginners", "2026-10-29",
 """
 <p>The easiest piano songs for adult beginners are melodies you already know that move mostly by step inside a small group of notes. Ode to Joy, Amazing Grace, Twinkle Twinkle, Jingle Bells, Au Clair de la Lune and When the Saints Go Marching In are where I would start. Minuet in G, the opening of F&uuml;r Elise, Grieg's Morning and the Swan Lake theme are the next step up.</p>
 
-<p>Why a tune you already know? Because your ear is far ahead of your hands. If you can hum a melody, you will hear immediately when your fingers get it wrong, and that is half of learning it. All ten of these are old melodies that belong to everyone, so free editions are easy to find. I am not printing any music here, only how I would think about each piece, and one practice tip for each.</p>
+<p>Why a tune you already know? Because your ear is far ahead of your hands. If you can hum a melody, you will hear immediately when your fingers get it wrong, and that is half of learning it. All ten of these are old melodies that belong to everyone, so public-domain editions are easy to find. I am not printing any music here, only how I would think about each piece, and one practice tip for each.</p>
 
 <h2>Four habits for every song on this list</h2>
 
