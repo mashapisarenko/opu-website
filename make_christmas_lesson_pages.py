@@ -129,7 +129,7 @@ def faq(d):
     if ki:
         easy += "%s is played in %s with %s beats in a bar. " % (nm, ki[0], ki[1])
     easy += "Play it one calm phrase at a time, and slow the video with YouTube's playback speed (Settings, then Playback speed)."
-    qs.append(("Is %s easy for beginners?" % nm, easy))
+    qs.append(("Is %s easy to play on piano?" % nm, easy))
     if ki:
         qs.append(("What key is %s in?" % nm,
           "In this lesson %s is in %s, with %s beats in a bar. The score is in the book Easy Christmas Piano for Adults." % (nm, ki[0], ki[1])))
@@ -273,7 +273,7 @@ def page(d, all_d):
 def hub(all_d):
     url = SITE + "/christmas/"
     ready = [d for d in all_d if d["vid"]]
-    title = "Easy Christmas Piano Lessons for Adults — 15 Carol Tutorials"
+    title = "Easy Christmas Carols on Piano for Adult Beginners (15 Lessons)"
     desc = ("Easy Christmas piano lessons for adults teaching themselves: %d carol tutorials with Dr. Maria Pisarenko, DMA, "
             "each with the carol's story, chapters, a play-along and the sheet music.") % len(ready)
     img = "https://i.ytimg.com/vi/%s/maxresdefault.jpg" % ready[0]["vid"]
@@ -297,7 +297,7 @@ def hub(all_d):
     out += '''<section class="section">
   <div class="wrap" style="max-width:820px">
     <p class="eyebrow"><a href="../index.html">&larr; Home</a></p>
-    <h1 style="margin-bottom:6px">Easy Christmas Piano Lessons for Adults</h1>
+    <h1 style="margin-bottom:6px">Easy Christmas Carols on Piano for Adult Beginners (15 Lessons)</h1>
     <p class="sub" style="color:#5b6478;margin-top:0">%(n)d carol tutorials for adults who are teaching themselves, with Dr. Maria Pisarenko, DMA.</p>
     <article class="post">
 <p>I am Dr. Maria Pisarenko, a concert pianist with a Doctor of Musical Arts degree. Each lesson below is calm and short: the story of the carol, how to start, and then a play-along. No teacher beside you is needed, and you can slow any video with YouTube&#x27;s playback speed.</p>
