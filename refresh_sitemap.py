@@ -98,7 +98,7 @@ def main():
         entries.append(("blog/" + p.name, git_date(p)))
     for p in sorted((HERE / "christmas").glob("*.html")):
         if indexable(p):
-            entries.append(("christmas/" + p.name, git_date(p)))
+            entries.append(("christmas/" if p.name == "index.html" else "christmas/" + p.name, git_date(p)))
     shop_dir = HERE / "shop"
     if (shop_dir / "index.html").exists():
         entries.append(("shop/", git_date(shop_dir / "index.html")))
