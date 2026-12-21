@@ -74,7 +74,7 @@
         f.querySelectorAll("input,select,textarea,button").forEach(function (x) { x.disabled = true; });
         btn.textContent = "Sent \u2713";
         ok.style.display = "block";
-        if (window.gtag) gtag("event", "opu_form_sent", { found_via: v("found_via"), recording: hasFile ? 1 : 0 });
+        if (window.gtag) gtag("event", "opu_form_sent", { found_via: v("found_via"), recording: hasFile ? 1 : 0, door: (window.OPU && window.OPU.door) ? window.OPU.door() : "other" });
       }).catch(function (e) {
         btn.disabled = false; btn.textContent = "Send";
         err.innerHTML = (e && e.message && e.message !== "failed" && e.message !== "Failed to fetch" ? e.message + " " : "The form could not send just now. ") +
@@ -109,6 +109,23 @@
         category: "article",
         asin: m ? m[1].toUpperCase() : (/amzn\.to/i.test(href) ? "short-link" : ""),
         link_url: href.slice(0, 100)
+      });
+    } catch (err) { /* never break the link */ }
+  });
+})();
+
+/* 2026-12-21: count every click on a link to YouTube (course playlist, lessons, channel) so the site can see how many visitors it sends there. */
+(function () {
+  "use strict";
+  document.addEventListener("click", function (e) {
+    try {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a || typeof window.gtag !== "function") return;
+      var host = (a.hostname || "").toLowerCase();
+      if (!/(^|\.)youtube\.com$|(^|\.)youtu\.be$/.test(host)) return;
+      window.gtag("event", "youtube_click", {
+        link_url: (a.href || "").slice(0, 100),
+        page_path: location.pathname
       });
     } catch (err) { /* never break the link */ }
   });

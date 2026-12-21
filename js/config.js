@@ -46,3 +46,20 @@ window.OPU = {
   TIKTOK: "https://www.tiktok.com/@online.piano.university",
   PINTEREST: "https://www.pinterest.com/OnlinePianoUniversity/"
 };
+
+/* 2026-12-21: "door" = which part of the site a subscriber or sender came through.
+   Used as hidden Kit fields fields[door] / fields[page] and as the GA4 parameter on opu_form_sent. */
+window.OPU.doorFor = function (path) {
+  path = (path || "/").toLowerCase();
+  var file = path.split("/").pop() || "index.html";
+  if (path.indexOf("/shop/") === 0) return "shop";
+  if (path.indexOf("/christmas/") === 0 || path === "/christmas") return "christmas";
+  if (path.indexOf("/blog/") === 0) {
+    return /keyboard|digital-piano|gift|bench|pedal|headphones|metronome|best-/.test(file) ? "blog-gear" : "blog-learning";
+  }
+  if (file === "submit.html" || file === "contact.html") return "feedback";
+  if (file === "index.html" || file === "free-course.html" || file === "start.html" || file === "first-piece.html" ||
+      file === "lessons.html" || file.indexOf("piano-lessons-") === 0) return "course";
+  return "other";
+};
+window.OPU.door = function () { return window.OPU.doorFor(location.pathname); };

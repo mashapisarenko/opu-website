@@ -37,6 +37,13 @@
       form.setAttribute("method", "post");
       form.setAttribute("target", "opu_sink");
     }
+    // 2026-12-21: tag every subscriber with the door they came through (Kit custom fields "door" and "page")
+    [["fields[door]", C.door ? C.door() : "other"], ["fields[page]", location.pathname]].forEach(function (kv) {
+      if (form.querySelector('input[name="' + kv[0] + '"]')) return;
+      var h = document.createElement("input");
+      h.type = "hidden"; h.name = kv[0]; h.value = kv[1];
+      form.appendChild(h);
+    });
     form.addEventListener("submit", function (e) {
       if (!C.FORM_ACTION) e.preventDefault();
       var input = form.querySelector('input[type="email"]');

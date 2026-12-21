@@ -299,8 +299,7 @@ GIFT_CARD = ('<a class="giftcard" href="../gift-certificate.html"><div class="gc
 
 BANNER_LEAD = "Black Friday at Online Piano University"  # change to "Holiday gifts at Online Piano University" later
 BANNER_REST = "lock in 2026 lesson prices. Prices increase January 1, 2027 — gift certificates bought by December 31 keep today's price."
-BANNER = ('<aside class="bf-banner" role="note"><div class="wrap"><a href="../gift-certificate.html"><strong>%s:</strong> %s</a></div></aside>'
-          % (BANNER_LEAD, BANNER_REST.replace("'", "&#39;")))
+BANNER = ""  # Black Friday banner removed 2026-12-21 (offer ended)
 
 # department nav shown under the banner on every shop page
 NAV = [("index", "Shop home"), ("pianos", "Pianos"), ("digital-pianos", "Digital pianos"), ("home-digital-pianos", "Home pianos"),
