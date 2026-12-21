@@ -38,7 +38,7 @@
       form.setAttribute("target", "opu_sink");
     }
     // 2026-12-21: tag every subscriber with the door they came through (Kit custom fields "door" and "page")
-    [["fields[door]", C.door ? C.door() : "other"], ["fields[page]", location.pathname]].forEach(function (kv) {
+    [["fields[door]", form.getAttribute("data-door") || (C.door ? C.door() : "other")], ["fields[page]", location.pathname]].forEach(function (kv) {
       if (form.querySelector('input[name="' + kv[0] + '"]')) return;
       var h = document.createElement("input");
       h.type = "hidden"; h.name = kv[0]; h.value = kv[1];
@@ -49,6 +49,12 @@
       var input = form.querySelector('input[type="email"]');
       var ok = form.parentElement.querySelector(".form-ok");
       if (!input || !input.value) return;
+      // a waitlist form (data-waitlist) delivers nothing: it only confirms
+      if (form.hasAttribute("data-waitlist")) {
+        if (ok) { ok.innerHTML = "&#10003; Thank you &mdash; I will write once, when the book is out."; ok.style.display = "block"; }
+        setTimeout(function () { form.reset(); }, 2500);
+        return;
+      }
       // a form may carry its own file; otherwise it delivers the Starter Guide
       var path = form.getAttribute("data-download") || GUIDE_PATH;
       var fname = form.getAttribute("data-filename") || "Piano_Starter_Guide_by_Dr_Maria_Pisarenko.pdf";

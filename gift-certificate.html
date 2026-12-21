@@ -275,9 +275,9 @@
 <body>
 
 <!-- SEASON BANNER. Swap ONLY the lead phrase inside <span id="season-lead"> as the season changes
-     (the script below also switches it automatically by date: Black Friday to Nov 30, holiday gifts Dec 1-25, last days Dec 26-31).
+     (the script below also switches it automatically by date: holiday gifts to Dec 25, last days Dec 26-31).
      Keep the sentence after it unchanged; it states no new price. -->
-<div class="seasonbar" role="note"><div class="wrap"><b><span id="season-lead">Black Friday at Online Piano University:</span></b> Lock in 2026 lesson prices: prices increase January 1, 2027. Gift certificates bought by December 31 keep today's price.</div></div>
+<div class="seasonbar" role="note"><div class="wrap"><b><span id="season-lead">Holiday gifts at Online Piano University:</span></b> Lock in 2026 lesson prices: prices increase January 1, 2027. Gift certificates bought by December 31 keep today's price.</div></div>
 
 <header class="site">
   <div class="wrap nav">
@@ -561,15 +561,14 @@
 <script src="js/gift-order.js" defer></script>
 
 <script>
-/* Season lead phrase: Black Friday to Nov 30, holiday gifts Dec 1-25, last days Dec 26-31.
-   Edit the three strings here, or edit #season-lead by hand. The sentence after it never changes. */
+/* Season lead phrase: holiday gifts to Dec 25, last days Dec 26-31.
+   Edit the strings here, or edit #season-lead by hand. The sentence after it never changes. */
 (function(){
   try {
     var el = document.getElementById("season-lead"); if (!el) return;
     var d = new Date(), m = d.getMonth() + 1, day = d.getDate();
     if (m === 12 && day <= 25) el.textContent = "Holiday gifts at Online Piano University:";
     else if (m === 12) el.textContent = "Last days at 2026 prices:";
-    else if (m === 11 && day > 30) el.textContent = "Holiday gifts at Online Piano University:";
   } catch (e) {}
 })();
 /* Package buttons preselect the package in the gift order form: see js/gift-order.js */
