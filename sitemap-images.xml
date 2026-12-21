@@ -18,6 +18,9 @@
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-cashapp.png</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/pay/pay-qr-zelle.png</image:loc></image:image>
   </url>
+  <url><loc>https://onlinepianouniversity.com/giveaway.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://onlinepianouniversity.com/</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/dr-maria-pisarenko-concert-pianist-at-piano.jpg</image:loc></image:image>
     <image:image><image:loc>https://onlinepianouniversity.com/images/easy-christmas-piano-for-adults-cover-600.webp</image:loc></image:image>
@@ -366,6 +369,9 @@
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/how-to-read-the-grand-staff.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-pink-floor.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://onlinepianouniversity.com/blog/how-to-tell-if-you-are-actually-improving.html</loc>
+    <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-pink-gown.jpg</image:loc></image:image>
   </url>
   <url><loc>https://onlinepianouniversity.com/blog/inside-a-central-music-school-for-gifted-children.html</loc>
     <image:image><image:loc>https://onlinepianouniversity.com/images/blog/dr-maria-pisarenko-piano-concert-gown.jpg</image:loc></image:image>
