@@ -56,7 +56,7 @@
       }
       // a waitlist form (data-waitlist) delivers nothing: it only confirms
       if (form.hasAttribute("data-waitlist")) {
-        if (ok) { ok.innerHTML = "&#10003; Thank you &mdash; I will write once, when the book is out."; ok.style.display = "block"; }
+        if (ok) { ok.innerHTML = form.getAttribute("data-door") === "course-waitlist" ? "&#10003; Thank you &mdash; you are on the list. I will write when the first pieces are ready." : "&#10003; Thank you &mdash; I will write once, when the book is out."; ok.style.display = "block"; }
         setTimeout(function () { form.reset(); }, 2500);
         return;
       }
