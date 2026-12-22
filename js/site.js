@@ -56,7 +56,8 @@
       }
       // a waitlist form (data-waitlist) delivers nothing: it only confirms
       if (form.hasAttribute("data-waitlist")) {
-        if (ok) { ok.innerHTML = form.getAttribute("data-door") === "course-waitlist" ? "&#10003; Thank you &mdash; you are on the list. I will write when the first pieces are ready." : "&#10003; Thank you &mdash; I will write once, when the book is out."; ok.style.display = "block"; }
+        var when = form.getAttribute("data-door") === "course-waitlist" ? " You will get the first notice when the first pieces are ready." : " You will get the first notice.";
+        if (ok) { ok.innerHTML = "&#10003; Thank you &mdash; you are on the list." + when + " You will also receive the free Starter Guide and occasional letters; you can unsubscribe at any time."; ok.style.display = "block"; }
         setTimeout(function () { form.reset(); }, 2500);
         return;
       }
@@ -70,8 +71,8 @@
       a.click();
       a.remove();
       if (ok) {
-        var what = form.getAttribute("data-download") ? "Your piece is" : "Your guide is";
-        ok.innerHTML = "✓ " + what + " downloading now — and a copy is on its way to your inbox! (If the download didn't start, <a href='" + path + "' download style='color:#bfe0c0;text-decoration:underline'>click here</a>.)";
+        var what = form.getAttribute("data-download") ? "Your piece is downloading now. Check your inbox for the free Starter Guide." : "Your guide is downloading now — check your inbox for the Starter Guide.";
+        ok.innerHTML = "✓ " + what + " (If the download didn't start, <a href='" + path + "' download style='color:#bfe0c0;text-decoration:underline'>click here</a>.)";
         ok.style.display = "block";
       }
       setTimeout(function () { form.reset(); }, 2500);
