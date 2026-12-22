@@ -57,7 +57,7 @@ FAQS = [
  ("Do online lessons work outside the US and in my time zone?",
   "Yes. I teach adults online, worldwide, and we book lessons at a time that suits their time zone. All they need is the instrument and a phone, tablet or laptop with a camera."),
  ("How does the lesson gift certificate arrive?",
-  "By email. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2. You can print it or forward it. The person books the first lesson whenever they are ready; once lessons begin, a ten-lesson package is used within six months and a four-lesson package within two months."),
+  "By email. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2. You can print it or forward it. The certificate is valid for three months from the date of purchase."),
  ("Do the lessons work with any piano or keyboard?",
   "Yes. Any acoustic piano, digital piano or full-size keyboard works for lessons. I recommend 88 weighted keys, which every instrument in these three sets has, because that is the touch they will keep learning on."),
  ("What is the Alfred book, and why this one?",
