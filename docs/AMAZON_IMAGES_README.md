@@ -22,7 +22,7 @@ Amazon's official **Creators API** (the successor to PA-API 5).
    replaces the drawn illustration with an `<img>` whose `src` is the URL the API
    returned (hotlinked, never downloaded or re-hosted), `alt` = product title,
    `loading="lazy"`, `width`/`height` from the API. The image stays inside the
-   existing affiliate link (`https://www.amazon.com/dp/ASIN?tag=musicalgalaxi-20`),
+   existing affiliate link (`https://www.amazon.com/dp/ASIN?tag=opusite-20`),
    so the `affiliate_click` GA4 event is unchanged. If there is no entry, the entry is
    stale, the host is not an Amazon image host, or the image fails to load, the card
    keeps its illustration.
@@ -42,7 +42,7 @@ Amazon's official **Creators API** (the successor to PA-API 5).
 | `AMAZON_CREATORS_CLIENT_SECRET` | Secret (Client Secret) |
 | `AMAZON_CREATORS_CREDENTIAL_VERSION` | Version, e.g. `3.1` (optional; default `3.1`) |
 
-The partner tag `musicalgalaxi-20` is set in the workflow (not secret). The marketplace
+The partner tag `opusite-20` is set in the workflow (not secret). The marketplace
 is fixed to `www.amazon.com`.
 
 ## Run it by hand

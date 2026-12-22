@@ -3,7 +3,7 @@ Run after make_christmas_lesson_pages.py."""
 import glob, re
 A, B = '<!--opu-carol-promo-->', '<!--/opu-carol-promo-->'
 V = 'https://www.youtube.com/watch?v=PyVkZn9fVNY'
-T = '?tag=musicalgalaxi-20'
+T = '?tag=opusite-20'
 BTN = 'display:inline-block;margin:0 8px 8px 0;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none;'
 BOX = A + f'''<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:20px 0;padding:16px 18px;border:1px solid #e8b84b;border-radius:14px;background:#fffaf0">
 <img src="../images/easy-christmas-piano-for-adults-cover-600.webp" width="84" height="109" alt="Easy Christmas Piano for Adults, book cover" loading="lazy" style="flex:0 0 auto;border-radius:4px">

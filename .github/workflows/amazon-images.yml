@@ -43,7 +43,7 @@ jobs:
           AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
           AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
           AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_VERSION }}
-          AMAZON_PARTNER_TAG: musicalgalaxi-20
+          AMAZON_PARTNER_TAG: opusite-20
         run: python3 scripts/fetch_amazon_images.py
 
       - name: On failure, drop image links older than 24 hours

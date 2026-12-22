@@ -49,6 +49,11 @@
       var input = form.querySelector('input[type="email"]');
       var ok = form.parentElement.querySelector(".form-ok");
       if (!input || !input.value) return;
+      // 2026-12-22: count the signup in GA4. Kit answers inside a hidden iframe we cannot read,
+      // so this counts a submit with a valid address.
+      if (C.FORM_ACTION && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(input.value.trim()) && typeof window.gtag === "function") {
+        try { window.gtag("event", "kit_signup", { door: form.getAttribute("data-door") || "general", page: location.pathname }); } catch (err) { /* never break the form */ }
+      }
       // a waitlist form (data-waitlist) delivers nothing: it only confirms
       if (form.hasAttribute("data-waitlist")) {
         if (ok) { ok.innerHTML = "&#10003; Thank you &mdash; I will write once, when the book is out."; ok.style.display = "block"; }

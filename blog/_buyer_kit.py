@@ -5,7 +5,7 @@ and come only from products.json (verified listings) and manufacturer spec pages
 import html
 from _buyer_products import P
 
-TAG = "musicalgalaxi-20"
+TAG = "opusite-20"
 L1 = "https://youtu.be/AzU01rYWHK8"
 UPDATED = "November 14, 2026"
 BTN = ('style="display:inline-block;padding:9px 18px;margin:6px 0;background:#7a1f3d;color:#fff;border-radius:8px;'

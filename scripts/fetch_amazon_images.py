@@ -9,7 +9,7 @@ Standard library only. Credentials come ONLY from environment variables:
     AMAZON_CREATORS_CLIENT_ID          Credential ID   (Associates Central > Tools > Creators API)
     AMAZON_CREATORS_CLIENT_SECRET      Secret
     AMAZON_CREATORS_CREDENTIAL_VERSION Version, e.g. 3.1 (default 3.1 = North America)
-    AMAZON_PARTNER_TAG                 store ID, default musicalgalaxi-20
+    AMAZON_PARTNER_TAG                 store ID, default opusite-20
 
 Usage (from opu-website/):
     python3 scripts/fetch_amazon_images.py                 # fetch and write the JSON
@@ -44,7 +44,7 @@ OUT = os.path.join(HERE, "data", "amazon_images.json")
 
 API_URL = "https://creatorsapi.amazon/catalog/v1/getItems"
 MARKETPLACE = "www.amazon.com"
-DEFAULT_TAG = "musicalgalaxi-20"
+DEFAULT_TAG = "opusite-20"
 BATCH = 10                 # GetItems: "up to 10 ASINs in a single request"
 MIN_GAP = 1.1              # seconds between calls: initial allowance is 1 TPS (8640 TPD)
 MAX_AGE = 24 * 3600        # Associates IP License: an image link may be stored up to 24 hours

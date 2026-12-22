@@ -4,7 +4,7 @@
 Run from opu-website/:  python3 make_shop_pages.py [path/to/products.json]
 Rules baked in: no prices, no ratings or review counts, no Amazon images (cards use our own
 type illustrations from images/shop/types/, mapped in shop_illus.py); every link is
-https://www.amazon.com/dp/{ASIN}?tag=musicalgalaxi-20 with rel="sponsored nofollow noopener".
+https://www.amazon.com/dp/{ASIN}?tag=opusite-20 with rel="sponsored nofollow noopener".
 price_usd_seen is used only to bucket gift guides, and is never printed.
 
 2026-11-10: SEO + store layer (shop_seo.py) - answer-first hero lines, buyer-question H2s,
@@ -23,7 +23,7 @@ from shop_text import ARTICLE, GUIDES, HUB
 import shop_seo as S
 
 SITE = "https://onlinepianouniversity.com"
-TAG = "musicalgalaxi-20"
+TAG = "opusite-20"
 DISC = ("As an Amazon Associate I earn from qualifying purchases. Some links on this page are affiliate links; "
         "buying through them costs you nothing extra.")
 TIERS = [("budget", "Budget picks"), ("mid", "Mid-range picks"), ("premium", "Premium picks"), ("luxury", "Luxury picks")]
@@ -32,7 +32,7 @@ ILLUS_NOTE = "Illustrations show the type of product; see the exact item and its
 OUT = HERE / "shop"
 PRODUCTS = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "_shop" / "products.json"
 
-# International buyers. Amazon OneLink is NOT active on the musicalgalaxi-20 account yet, so the
+# International buyers. Amazon OneLink is NOT active on the opusite-20 account yet, so the
 # visible line only says the links go to Amazon.com. Once OneLink is live, set this to True and
 # regenerate: the OneLink sentence replaces the visible line on every shop page.
 ONELINK_ACTIVE = True
@@ -505,6 +505,9 @@ def gift_pool(extra_asins):
             seen.add(p["asin"]); out.append(p)
     return out
 
+# 2026-12-22: the author's own book, on the teachers' gift guide (top Google landing page)
+TEACHER_BOOK_BOX = '<div class="howbox" style="margin:22px 0"><h2 style="font-size:1.12rem;margin:0 0 6px">A book by the author of this guide</h2><p style="margin:0 0 8px">Easy Christmas Piano for Adults has 15 carols arranged for adult beginners by a concert pianist. Each carol comes with its own video lesson.</p><p style="margin:0"><a href="../books.html">See the book</a></p></div>'
+
 def build_guide(slug):
     g = GUIDES[slug]
     sections = g["sections"](pick, gift_pool, band_sections)
@@ -514,6 +517,7 @@ def build_guide(slug):
         ST.quick_box(slug) +
         head_block(slug, top3_html(None, slug, [(sec[0], sec[2][0]) for sec in sections if sec[2]][:3])) +
         '<div class="shop-prose">%s</div>' % g["intro_html"] +
+        (TEACHER_BOOK_BOX if slug == "gifts-for-piano-teachers" else "") +
         (GIFT_CARD if g.get("gift_card") else "") +
         '<div class="howbox"><h2>%s</h2><p style="margin:0">%s</p></div>' % (esc(g.get("q_why", "Why trust a concert pianist's list?")),
                                                                            esc(D.WHY_GIFT if g.get("gift", True) else D.WHY)) +

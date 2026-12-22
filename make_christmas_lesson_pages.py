@@ -11,8 +11,8 @@ ROOT = HERE.parent
 LV2 = ROOT / "_reels/_shared/lessons_v2"
 DL = pathlib.Path(os.path.expanduser("~/mnt/Downloads/YouTube_Carols_Lessons_v2"))
 SITE = "https://onlinepianouniversity.com"
-BOOK = "https://www.amazon.com/dp/B0HTW91GNG?tag=musicalgalaxi-20"
-KINDLE = "https://www.amazon.com/dp/B0HV28CBVT?tag=musicalgalaxi-20"
+BOOK = "https://www.amazon.com/dp/B0HTW91GNG?tag=opusite-20"
+KINDLE = "https://www.amazon.com/dp/B0HV28CBVT?tag=opusite-20"
 
 ORDER = ["SN","AM","OCLC","FN","OIR","IHB","OHN","JB","JW","DH","WW","OCAF","HK","EM","CC"]
 PLAYALONG = dict(SN="tEebc8u6gRI",AM="oiAeAnod_Gk",OCLC="Xjg3hoRj7xA",FN="IxRfvtpbOcM",OIR="B_gMiW7WAEA",

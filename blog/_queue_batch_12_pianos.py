@@ -5,7 +5,7 @@
 # on 2026-11-14, links in the standard affiliate format, US spelling, no Las Vegas.
 import json, pathlib
 L1 = "https://youtu.be/AzU01rYWHK8"
-TAG = "musicalgalaxi-20"
+TAG = "opusite-20"
 DISC = ('<p><em>As an Amazon Associate I earn from qualifying purchases. That never changes what I recommend: every item here is something I would tell my own '
         'adult students to look at. Check today&#39;s price on Amazon.</em></p>')
 BTN = ('style="display:inline-block;padding:9px 18px;margin:6px 0;background:#7a1f3d;color:#fff;border-radius:8px;font-weight:600;text-decoration:none;font-size:.95rem"')
@@ -98,10 +98,10 @@ SPECS.append(spec("are-digital-grand-pianos-worth-it", "2026-11-24",
 """ + DISC + """
 <h2>What do you really get with a digital grand?</h2>
 <p>The grand shape, mostly. The keys, the sound and the pedals are what matter for playing, and many digital pianos have them. A digital grand adds the lid, the legs and a presence in the room. For some adults, that presence is the reason they will sit down every evening, and that is a good reason. It is just not a musical one, so be honest with yourself about which you are paying for.</p>
-<h3><a href="https://www.amazon.com/dp/B0BSKN3HNT?tag=musicalgalaxi-20" rel="sponsored nofollow noopener" target="_blank">Roland GP-3</a></h3>
+<h3><a href="https://www.amazon.com/dp/B0BSKN3HNT?tag=opusite-20" rel="sponsored nofollow noopener" target="_blank">Roland GP-3</a></h3>
 <p><strong>Who it is for:</strong> A home that wants a grand-shaped piano without an acoustic one.</p>
 <p>Roland describes the GP-3 as the most compact and affordable grand in its digital grand line, with Roland technologies in a compact grand piano design. It is the one digital grand I found on Amazon on November 14, 2026 that I could verify as available.</p>
-<p><a href="https://www.amazon.com/dp/B0BSKN3HNT?tag=musicalgalaxi-20" rel="sponsored nofollow noopener" target="_blank" """ + BTN + """>See it on Amazon &rarr;</a></p>
+<p><a href="https://www.amazon.com/dp/B0BSKN3HNT?tag=opusite-20" rel="sponsored nofollow noopener" target="_blank" """ + BTN + """>See it on Amazon &rarr;</a></p>
 
 <h2>What should I consider instead of a digital grand?</h2>
 <p>If you want the best touch for the money, look at wooden-key models such as the <a href="what-is-a-hybrid-piano.html">hybrid pianos in my guide</a>, or at a premium cabinet from my list of <a href="best-premium-digital-pianos-for-returning-players.html">premium digital pianos</a>. If you want a piano that costs less and still serves a first few years, begin with a <a href="../shop/digital-pianos.html">portable digital piano</a>. If you want a real acoustic grand, go to a piano dealer, because I could not verify one sold and shipped on Amazon.</p>

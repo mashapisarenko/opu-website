@@ -8,7 +8,7 @@ Build:  python3 blog/_queue_batch_16_xmas_book.py  then
         python3 blog/_make_post.py blog/_specs_batch_16_xmas_book.json blog/_queue"""
 import json, pathlib
 
-AMZ = "https://www.amazon.com/dp/B0HTW91GNG?tag=musicalgalaxi-20"
+AMZ = "https://www.amazon.com/dp/B0HTW91GNG?tag=opusite-20"
 PLAYLIST = "https://www.youtube.com/playlist?list=PLXnY1gtMLZI4"
 BOOK = "Easy Christmas Piano for Adults &mdash; 15 Favorite Christmas Carols with Their Stories and Paintings"
 YT = {

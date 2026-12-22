@@ -4,7 +4,7 @@ Called from make_shop_pages.py (head_block -> BOOK.strip(slug)) and shop_complet
 Rules: her own cover is allowed (it is her book, unlike Amazon product photos); no price on shop pages (the shop never prints Amazon prices);
 the Associate disclosure sits next to the link; data-asin goes on the BUTTON only, never on an a.pimg (js/shop.js would swap the cover for an Amazon photo)."""
 ASIN = "B0HTW91GNG"
-TAG = "musicalgalaxi-20"
+TAG = "opusite-20"
 URL = "https://www.amazon.com/dp/%s?tag=%s" % (ASIN, TAG)
 BOOK_SLUGS = {"christmas-gifts-for-pianists", "gifts-for-adult-beginners", "gifts-for-pianists", "stocking-stuffers-for-musicians"}
 FIRST_SLUGS = {"piano-books-and-sheet-music"}   # the book goes BEFORE the top-3 on the books department

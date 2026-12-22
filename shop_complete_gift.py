@@ -15,7 +15,7 @@ H1 = "The complete piano gift: an instrument, a teacher, and the book."
 LABEL = "The Complete Piano Gift"
 ANSWER = ("A piano without a plan becomes furniture. This gift gives the person all three things a new pianist needs: "
           "an instrument, a teacher and a method book, chosen by a concert pianist, Dr. Maria Pisarenko, DMA.")
-TAG = "musicalgalaxi-20"
+TAG = "opusite-20"
 # Alfred's Basic Adult All-in-One Course, Level 1: the edition the amzn.to/4eZzt2w link on the Alfred page resolves to,
 # and the one that gets clicks in the Associates report (2026-12-01). Not in products.json, so it is described here.
 ALFRED_ASIN = "B0FG138Q8P"

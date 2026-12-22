@@ -49,7 +49,7 @@ add("cdps360", "Casio CDP-S360", "B09S3XB13K", "A budget-minded adult beginner w
 def AUurl(a): return "https://www.amazon.com.au/dp/%s?tag=musicalgalaxi-22" % a
 def au(s):
     import re
-    s = re.sub(r"https://www\.amazon\.com/dp/([A-Z0-9]+)\?tag=musicalgalaxi-20", lambda m: AUurl(m.group(1)), s)
+    s = re.sub(r"https://www\.amazon\.com/dp/([A-Z0-9]+)\?tag=opusite-20", lambda m: AUurl(m.group(1)), s)
     return s.replace("See it on Amazon &rarr;", "See it on Amazon Australia &rarr;")
 
 SOURCES = {
