@@ -3,9 +3,15 @@
 (function () {
   var holders = document.querySelectorAll("[data-opu-form]");
   if (!holders.length) return;
-  var backend = ((window.OPU && window.OPU.BACKEND_URL) || "").replace(/\/$/, "");
+  // 2026-12-22: on most pages this file loads BEFORE js/config.js (both deferred), so the engine
+  // address must be read again once every script has run; reading it only here left it empty
+  // and "Send" fell back to the visitor's mail app, dropping any attached recording.
+  var backend = "";
+  function readBackend() { backend = ((window.OPU && window.OPU.BACKEND_URL) || "").replace(/\/$/, ""); return backend; }
+  readBackend();
   var MAIL = "maria@onlinepianouniversity.com";
-  if (backend) { try { fetch(backend + "/health", { mode: "cors" }).catch(function () {}); } catch (e) {} } // wake the engine
+  function wake() { if (readBackend()) { try { fetch(backend + "/health", { mode: "cors" }).catch(function () {}); } catch (e) {} } } // wake the engine
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wake); else wake();
 
   var lessons = "";
   for (var i = 1; i <= 41; i++) lessons += '<option value="' + i + '">Lesson ' + i + "</option>";
@@ -56,7 +62,7 @@
       if (!v("found_via")) { err.textContent = "Please tell me how you found us."; err.style.display = "block"; return; }
       var hasFile = file.files.length > 0;
       if (hasFile && (!v("lesson") || !f.elements.consent.checked)) { err.textContent = "For a recording, please choose the lesson and tick the box."; err.style.display = "block"; return; }
-      if (!backend) { window.location.href = mailto(); return; }
+      if (!readBackend()) { window.location.href = mailto(); return; }
       btn.disabled = true; btn.textContent = "Sending...";
       var fd = new FormData();
       ["name", "email", "found_via", "found_other", "need", "message", "website"].forEach(function (k) { fd.append(k, v(k)); });
