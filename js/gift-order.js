@@ -7,12 +7,12 @@
   var MAIL = (window.OPU && window.OPU.EMAIL) || "maria@onlinepianouniversity.com";
 
   var PACKAGES = [
-    { key: "850", label: "10 × 60 minutes", price: 850 },
-    { key: "450", label: "10 × 30 minutes", price: 450 },
-    { key: "360", label: "4 × 60 minutes", price: 360 },
-    { key: "200", label: "4 × 30 minutes", price: 200 },
-    { key: "100", label: "1 × 60 minutes", price: 100 },
-    { key: "60", label: "1 × 30 minutes", price: 60 }
+    { key: "900", label: "10 × 60 minutes", price: 900 },
+    { key: "500", label: "10 × 30 minutes", price: 500 },
+    { key: "380", label: "4 × 60 minutes", price: 380 },
+    { key: "220", label: "4 × 30 minutes", price: 220 },
+    { key: "110", label: "1 × 60 minutes", price: 110 },
+    { key: "70", label: "1 × 30 minutes", price: 70 }
   ];
   var DESIGNS = [
     { v: "Christmas", img: "christmas" },

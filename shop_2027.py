@@ -46,7 +46,7 @@ PLAN = [
  ("Week 1: Set up and sit down.", "Place the keyboard where you will see it every day and set your bench so your forearms are level with the keys. Watch Lesson 1 of my free course, then play for ten minutes. The only goal is to do it again tomorrow."),
  ("Week 2: Find your hands.", "Learn where middle C is and place both hands around it. Fifteen minutes a day, slowly, with the lessons in order. Skip nothing; the order is what makes it easy."),
  ("Week 3: Play a real tune.", "Choose the first short piece from the course and count it out loud. Practice it in small pieces, hands separately first, and stop each session while it still feels good."),
- ("Week 4: Record and send.", "Record yourself on your phone and <a href=\"../submit.html\">send me the recording</a>; I read it and tell you what I hear. Then decide what comes next: the free course alone, or private lessons with me."),
+ ("Week 4: Record and send.", "Record yourself playing a lesson from the course on your phone and <a href=\"../submit.html\">send me the recording</a>; I read it and tell you what I hear. Then decide what comes next: the free course alone, or private lessons with me."),
 ]
 
 FAQS = [

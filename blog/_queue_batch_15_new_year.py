@@ -26,7 +26,7 @@ BODY = """
 
 <h2>What should your first month look like?</h2>
 
-<p>Keep it small. In week one, set up the keyboard where you will see it every day and play for ten minutes. In week two, find middle C and place both hands around it. In week three, play your first short piece and count it out loud. In week four, record yourself and send me the recording. Fifteen to twenty minutes a day is enough; <a href="how-long-to-practice-piano-each-day.html">here is how I think about practice time</a>. The full four-week plan is on the <a href="../shop/start-piano-in-2027.html#first-month">2027 start page</a>.</p>
+<p>Keep it small. In week one, set up the keyboard where you will see it every day and play for ten minutes. In week two, find middle C and place both hands around it. In week three, play your first short piece and count it out loud. In week four, record yourself playing one of the lessons and send me the recording. Fifteen to twenty minutes a day is enough; <a href="how-long-to-practice-piano-each-day.html">here is how I think about practice time</a>. The full four-week plan is on the <a href="../shop/start-piano-in-2027.html#first-month">2027 start page</a>.</p>
 
 <h2>Keyboard or digital piano?</h2>
 

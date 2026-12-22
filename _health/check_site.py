@@ -35,7 +35,7 @@ def N(m): notice.append(m)
 def K(m): ok.append(m)
 
 
-REAL_PRICES = ["$100", "$60", "$360", "$200", "$850", "$450"]
+REAL_PRICES = ["$110", "$70", "$380", "$220", "$900", "$500"]
 FORBIDDEN = ["10% Welcome Discount", "$85 trial", "$29 per review", "$79 a month", "$79/month",
              "sweet-truffle", "netlify.app"]
 # press.html: "Las Vegas Review-Journal" / "Las Vegas Sun" are newspaper names (credentials).

@@ -28,17 +28,17 @@ SETS = [
  ("concert-gift", "The Concert Gift",
   "For the person who has wanted a real piano for years and is ready to take it seriously.",
   "B0CSMM5M1Z", "B0D15QXV5B", "Kawai DG30 digital grand, if they want the shape of a grand piano in the room",
-  ("Ten 60-minute online lessons", "10 &times; 60-minute lessons, $850", "$85 a lesson. Ten full hours: enough to build posture, reading and a first real repertoire."),
+  ("Ten 60-minute online lessons", "10 &times; 60-minute lessons, $900", "$90 a lesson. Ten full hours: enough to build posture, reading and a first real repertoire."),
   "A concert-quality instrument deserves a concert-quality start. Ten full lessons build the habits that let a fine piano sound like one."),
  ("serious-start", "The Serious Start",
   "For an adult who means it, wants weighted wooden keys, and needs a piano that fits a normal room.",
   "B0CJ5NPG1M", "B08M3P4XL4", "Kawai ES920, another portable piano with a refined touch",
-  ("Four 60-minute online lessons", "4 &times; 60-minute lessons, $360", "$90 a lesson. One hour a week for a month: the month that decides whether a new habit lasts."),
+  ("Four 60-minute online lessons", "4 &times; 60-minute lessons, $380", "$95 a lesson. One hour a week for a month: the month that decides whether a new habit lasts."),
   "The first month is where adults either stop or settle in. Four lessons carry them through it, at the instrument they will keep."),
  ("first-step", "The First Step",
   "For a first piano: 88 weighted keys, a sustain pedal in the box, and a small footprint.",
   "B01LY8OUQW", "B07MH391ZF", "Roland FP-10, a compact first piano with a fine touch",
-  ("Four 30-minute online lessons", "4 &times; 30-minute lessons, $200", "$50 a lesson. Half an hour a week for a month: a gentle start that still gives every week a next step."),
+  ("Four 30-minute online lessons", "4 &times; 30-minute lessons, $220", "$55 a lesson. Half an hour a week for a month: a gentle start that still gives every week a next step."),
   "An entry piano and four short lessons are the lowest-risk way to find out that they love it, with someone checking the hands from the first day."),
 ]
 
@@ -48,7 +48,7 @@ WHY = [
  ("Posture and hand set-up from day one.",
   "Bench height, a level forearm, a rounded hand and a free wrist. Habits formed alone in the first weeks are the hardest to undo later; I set them right in the first lesson."),
  ("Written feedback on recordings.",
-  "Between lessons, and long after the certificate is used, they can record themselves on a phone and <a href=\"../submit.html\">send me the recording</a>. I listen and write back."),
+  "Between lessons, and long after the certificate is used, they can record themselves playing a lesson from my free course on a phone and <a href=\"../submit.html\">send me the recording</a>. I listen and write back."),
 ]
 
 FAQS = [
