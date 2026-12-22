@@ -286,7 +286,7 @@ NEW_GUIDES = {
    faqs=[("What is a good Christmas gift for a pianist?", "Something they will use every day: practice headphones, a piano-style sustain pedal, a stand light or a metronome. For a pianist who has everything, a box set of great recordings."),
          ("What are good Hanukkah gifts for musicians?", "Small gifts for each night work well: music coasters, music socks, a piano keychain, a page clip, a practice journal, a book on music and the brain, a crystal music note and a musician's mug. They are listed together above."),
          ("When should I order Christmas gifts from Amazon?", "Earlier than you think. Delivery dates appear on each Amazon listing, and they move as December fills up."),
-         ("What if I would rather give lessons?", "A gift certificate for online lessons with me works for any level. Gift certificates bought by December 31 keep today's lesson price."),
+         ("What if I would rather give lessons?", "A gift certificate for online lessons with me works for any level."),
          _AFF],
    related=["stocking-stuffers-for-musicians", "gifts-for-pianists", "gifts-for-music-lovers"]),
 

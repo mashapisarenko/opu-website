@@ -71,7 +71,7 @@
     '<div><label for="g-from">From *</label><input id="g-from" name="from_line" autocomplete="off" placeholder="e.g. With love, Anna and Mark"></div></div>' +
     '<label id="g-dlabel">Certificate design *</label><div class="gdesigns" role="radiogroup" aria-labelledby="g-dlabel">' + designs + "</div>" +
     '<div class="ofrow"><div><label for="g-pkg">Package *</label><select id="g-pkg" name="package">' + opts + "</select></div>" +
-    '<div><label for="g-date">Delivery date <span>(optional)</span></label><input id="g-date" name="deliver_on" type="date"><small class="ghint">Send it on this date. Leave empty to send it as soon as it is ready.</small></div></div>' +
+    '<div><label for="g-date">Delivery date <span>(optional)</span></label><input id="g-date" name="deliver_on" type="date"><small class="ghint">Send it on this date. Leave empty to send it as soon as it is ready. No delivery dates from December 23 to January 1.</small></div></div>' +
     '<label for="g-remail">Recipient&rsquo;s email <span>(optional)</span></label><input id="g-remail" name="recipient_email" type="email" autocomplete="off" placeholder="If you would like me to send it to them directly on the date you choose">' +
     '<h4 class="gsub">2. About you</h4>' +
     '<div class="ofrow"><div><label for="g-name">Your name *</label><input id="g-name" name="buyer_name" autocomplete="name"></div>' +
@@ -139,12 +139,12 @@
       if (link) h += '<p><a class="btn gpaybtn" href="' + esc(link) + '" target="_blank" rel="noopener">Pay $' + p.price + " with PayPal or card &rarr;</a></p>";
       else h += '<p><a class="btn gpaybtn" href="#pay">See how to pay &darr;</a></p>';
     } else if (pay === "invoice") {
-      h += "<p>I will email you a PayPal invoice shortly. Nothing else to do until it arrives.</p>";
+      h += "<p>I will email you a PayPal invoice. Nothing else to do until it arrives.</p>";
     } else {
       h += "<p>Last step: send <b>$" + p.price + "</b> by " + esc(PAYNAME[pay]) + ".</p><p class=\"gpayhandle\">" + esc(HANDLES[pay]) + "</p>" +
         '<p>The QR code and the exact details are in <a href="#pay">How to pay</a> above. Please put the recipient’s name and “gift certificate” in the payment note.</p>';
     }
-    h += "<p><b>Your certificate arrives by email within 24 hours after payment.</b></p>";
+    h += "<p><b>Your certificate arrives by email. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2.</b></p>";
     thanks.innerHTML = h;
     f.style.display = "none"; thanks.style.display = "block";
     try { thanks.scrollIntoView({ behavior: "smooth", block: "start" }); thanks.focus({ preventScroll: true }); } catch (e) {}

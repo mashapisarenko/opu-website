@@ -282,7 +282,7 @@ def xmas_pair(slug):
             'Dr. Maria Pisarenko, a concert pianist who teaches adults online, wherever they live.</p>'
             '<p class="shop-links"><a class="btn" href="../gift-certificate.html">Give a lesson gift certificate</a> '
             '<a class="btn ghost" href="../lessons.html">See private online lessons</a></p>'
-            '<p style="margin:0;font-size:.95rem">Lesson prices increase January 1, 2027; gift certificates bought by December 31 keep today&#39;s price.</p></section>')
+            '</section>')
 
 def head_block(slug, top):
     return xmas_lead(slug) + BOOK.first(slug) + top + BOOK.strip(slug) + xmas_pair(slug) + CG.strip(slug) + Y27.strip(slug) + guide_callout(slug) + pair_strip(slug) + cross_sell(slug)
@@ -298,7 +298,7 @@ GIFT_CARD = ('<a class="giftcard" href="../gift-certificate.html"><div class="gc
              '<span class="btn">Give online lessons &rarr;</span></div></a>')
 
 BANNER_LEAD = "Black Friday at Online Piano University"  # change to "Holiday gifts at Online Piano University" later
-BANNER_REST = "lock in 2026 lesson prices. Prices increase January 1, 2027 — gift certificates bought by December 31 keep today's price."
+BANNER_REST = "gift certificates for online piano lessons."
 BANNER = ""  # Black Friday banner removed 2026-12-21 (offer ended)
 
 # department nav shown under the banner on every shop page

@@ -100,8 +100,8 @@ def build(g):
                '<p class="shop-links"><a class="btn" href="../lessons.html">See private online lessons</a> <a class="btn ghost" href="../free-course.html">&#9654; Start the free course</a> '
                '<a class="btn ghost" href="../gift-certificate.html">Give a lesson gift certificate</a></p>'
                '<div class="howbox" style="margin-top:16px"><h3 style="margin-top:0">From Christmas to the New Year</h3>'
-               '<p style="margin:0">Giving lessons for Christmas, or starting your own in January? <!-- TODO 2027-01-01: remove this price line and the same line on the other shop pages (xmas_pair, BANNER_REST in make_shop_pages.py) once lesson prices have changed -->'
-               'Gift certificates bought by December 31 keep today&#39;s price; lesson prices increase January 1, 2027.</p></div></section>')
+               '<p style="margin:0">Giving lessons for Christmas, or starting your own in January? '
+               'A gift certificate covers the first, and private online lessons cover the second.</p></div></section>')
     live_reads = [("how-long-to-practice-piano-each-day", "How long should you practice piano each day?"),
                   ("is-it-too-late-to-learn-piano-at-40-50-60", "Is it too late to learn piano at 40, 50 or 60?"),
                   ("weighted-vs-semi-weighted-keys", "Weighted or semi-weighted keys?"),

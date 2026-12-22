@@ -3,8 +3,7 @@
 An instrument + a lesson gift certificate + Alfred's Basic Adult All-in-One Course, Level 1, in three tiers.
 Called from make_shop_pages.py (build(globals()) and strip(slug)). Edit here, then rebuild.
 Rules: no Amazon prices, no ratings, no sale or discount words, no Amazon images; lesson prices exactly as on
-lessons.html; adults learning alone, worldwide; no Las Vegas; no children or parents.
-The price line carries the same TODO 2027-01-01 marker as shop_2027.py, so the January 1 task removes it here too."""
+lessons.html; adults learning alone, worldwide; no Las Vegas; no children or parents."""
 import html
 import shop_book as BOOK
 
@@ -54,11 +53,11 @@ WHY = [
 
 FAQS = [
  ("Will the piano arrive before Christmas?",
-  "Check the delivery date on Amazon before you buy; it depends on the item, the seller and your address. The lesson gift certificate arrives by email, so that part of the gift is never late."),
+  "Check the delivery date on Amazon before you buy; it depends on the item, the seller and your address. The lesson gift certificate arrives by email. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2."),
  ("Do online lessons work outside the US and in my time zone?",
   "Yes. I teach adults online, worldwide, and we book lessons at a time that suits their time zone. All they need is the instrument and a phone, tablet or laptop with a camera."),
  ("How does the lesson gift certificate arrive?",
-  "By email, within 24 hours of the order. You can print it or forward it. The person books the first lesson whenever they are ready; once lessons begin, a ten-lesson package is used within six months and a four-lesson package within two months."),
+  "By email. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2. You can print it or forward it. The person books the first lesson whenever they are ready; once lessons begin, a ten-lesson package is used within six months and a four-lesson package within two months."),
  ("Do the lessons work with any piano or keyboard?",
   "Yes. Any acoustic piano, digital piano or full-size keyboard works for lessons. I recommend 88 weighted keys, which every instrument in these three sets has, because that is the touch they will keep learning on."),
  ("What is the Alfred book, and why this one?",
@@ -136,8 +135,7 @@ def build(g):
         '<section class="shop-cta" id="why-lessons"><h2>Why give lessons with the instrument?</h2><ul class="shop-list">%s</ul>'
         '<p class="shop-links"><a class="btn" href="../gift-certificate.html#pricing">Give a lesson gift certificate</a> '
         '<a class="btn ghost" href="../lessons.html">See private online lessons</a> <a class="btn ghost" href="../free-course.html">&#9654; The free 41-lesson course</a></p>'
-        '<p style="margin:0;font-size:.95rem"><!-- TODO 2027-01-01: remove this price line and the same line on the other shop pages (xmas_pair, BANNER_REST in make_shop_pages.py; shop_2027.py) once lesson prices have changed -->'
-        'Lesson prices increase January 1, 2027; gift certificates bought by December 31 keep today&#39;s price.</p></section>' % why +
+        '</section>' % why +
         '<h2 style="margin-top:40px">What do people ask before giving a piano with lessons?</h2><div class="shop-faq">%s</div>' % faq_html(FAQS) +
         read_next(SLUG) +
         '<h2 style="margin-top:40px">What else might you need?</h2>' +

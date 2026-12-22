@@ -375,7 +375,7 @@ G_BODY = """
 
 <h2>3. The lessons</h2>
 
-<p>The free video course is where a beginner can start, and it costs nothing. For someone who would like a teacher, I offer a gift certificate for private online lessons with me. The lessons are online, by Zoom or FaceTime, anywhere in the world, in English or Russian. The printable certificate arrives by email within 24 hours, so it works for a last-minute gift too. You can read the details on the <a href="../gift-certificate.html">gift certificate page</a>.</p>
+<p>The free video course is where a beginner can start, and it costs nothing. For someone who would like a teacher, I offer a gift certificate for private online lessons with me. The lessons are online, by Zoom or FaceTime, anywhere in the world, in English or Russian. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2. You can read the details on the <a href="../gift-certificate.html">gift certificate page</a>.</p>
 
 <h2>Which one to give</h2>
 
@@ -394,9 +394,9 @@ S.append(dict(
     description="A Christmas gift for an adult who always wanted to play piano, in three parts: an instrument, a book of carols and online lessons with a concert pianist.",
     sub="Everyone knows someone who has said, &ldquo;I always wanted to play.&rdquo; Here is how to give them a piano, a book of carols and lessons, together or one at a time.",
     image="lead-pink-floor.jpg", image_alt="Dr. Maria Pisarenko at the grand piano",
-    cta_text="Lessons as a gift, by email within 24 hours:", cta_href="../gift-certificate.html", cta_link="See the gift certificates &rarr;",
+    cta_text="Lessons as a gift, by email:", cta_href="../gift-certificate.html", cta_link="See the gift certificates &rarr;",
     body=G_BODY.strip(),
-    faq=[["Does the lesson gift certificate arrive in time for Christmas?", "The printable certificate arrives by email within 24 hours of the order, so it works as a last-minute gift."],
+    faq=[["Does the lesson gift certificate arrive in time for Christmas?", "Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2."],
          ["Where are the lessons held?", "Online, by Zoom or FaceTime, anywhere in the world, in English or Russian."]]))
 
 # ---------------------------------------------------------------- h. First Noel / Hark
