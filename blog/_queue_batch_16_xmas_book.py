@@ -375,7 +375,7 @@ G_BODY = """
 
 <h2>3. The lessons</h2>
 
-<p>The free video course is where a beginner can start, and it costs nothing. For someone who would like a teacher, I offer a gift certificate for private online lessons with me. The lessons are online, by Zoom or FaceTime, anywhere in the world, in English or Russian. Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2. You can read the details on the <a href="../gift-certificate.html">gift certificate page</a>.</p>
+<p>The free video course is where a beginner can start, and it costs nothing. For someone who would like a teacher, I offer a gift certificate for private online lessons with me. The lessons are online, by Zoom or FaceTime, anywhere in the world, in English or Russian. You can read the details on the <a href="../gift-certificate.html">gift certificate page</a>.</p>
 
 <h2>Which one to give</h2>
 
@@ -396,7 +396,7 @@ S.append(dict(
     image="lead-pink-floor.jpg", image_alt="Dr. Maria Pisarenko at the grand piano",
     cta_text="Lessons as a gift, by email:", cta_href="../gift-certificate.html", cta_link="See the gift certificates &rarr;",
     body=G_BODY.strip(),
-    faq=[["Does the lesson gift certificate arrive in time for Christmas?", "Certificates ordered through December 22 are sent within 24 hours. Orders placed December 23 to January 1 are answered from January 2."],
+    faq=[["Does the lesson gift certificate arrive in time for Christmas?", "I send the certificate by email, text or WhatsApp, usually the same day."],
          ["Where are the lessons held?", "Online, by Zoom or FaceTime, anywhere in the world, in English or Russian."]]))
 
 # ---------------------------------------------------------------- h. First Noel / Hark
